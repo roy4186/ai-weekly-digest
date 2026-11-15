@@ -1,5 +1,61 @@
 [
   {
+    "title": "AI News: Things Will Never Be The Same",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2026-11-13T17:21:49Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 27,
+    "views": 118201,
+    "stars": 5,
+    "note": "notes/2026-11-14_G_Jrexy_5Bg.md",
+    "updated": "2026-11-15T00:28:53.647826+00:00",
+    "video_id": "G_Jrexy_5Bg"
+  },
+  {
+    "title": "How Mozilla uses GPT-6 Cyber to find and fix Firefox vulnerabilities",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-11-13T16:56:45Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 20,
+    "views": 13830,
+    "stars": 4,
+    "note": "notes/2026-11-14_PkAmyub12K8.md",
+    "updated": "2026-11-15T00:13:37.776967+00:00",
+    "video_id": "PkAmyub12K8"
+  },
+  {
+    "title": "【速報】Googleから最強モデル「Gemini 4 Carbon」公開。Geminiが最新モデルに刷新、HydrogenとArgonまで含めて徹底解説。Claude・GPTと5モデル対決も",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-13T13:47:43Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 16,
+    "views": 7085,
+    "stars": null,
+    "note": "notes/2026-11-13_8AMjNrZD-Q0.md",
+    "updated": "2026-11-15T00:12:17.450619+00:00",
+    "video_id": "8AMjNrZD-Q0"
+  },
+  {
+    "title": "【日本も強い】AI時代の日本を豊かにする、アメリカ・中国AIにはない武器とは",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-11-13T12:00:34Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 40,
+    "views": 64468,
+    "stars": 4,
+    "note": "notes/2026-11-13_8X9llevswTY.md",
+    "updated": "2026-11-15T00:10:58.323767+00:00",
+    "video_id": "8X9llevswTY"
+  },
+  {
     "title": "【超簡単】Museをプロ級に使いこなすために知るべき神機能5選！知らずに使っていない人は損してます…",
     "channel": "いまにゅのAIプログラミング塾",
     "company": "other",
@@ -40,6 +96,20 @@
     "note": "notes/2026-11-13_YmxpxJZvm4M.md",
     "updated": "2026-11-14T01:19:13.985966+00:00",
     "video_id": "YmxpxJZvm4M"
+  },
+  {
+    "title": "Gemini 4 Hydrogen Just Dropped (Personally Tested)",
+    "channel": "Paul J Lipsky",
+    "company": "",
+    "published": "2026-11-12T18:39:24Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 9,
+    "views": 172838,
+    "stars": 4,
+    "note": "notes/2026-11-13_bm8x0hopWTU.md",
+    "updated": "2026-11-15T00:31:48.057498+00:00",
+    "video_id": "bm8x0hopWTU"
   },
   {
     "title": "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic",
@@ -348,6 +418,20 @@
     "note": "notes/2026-11-11_1FurWDiK9A4.md",
     "updated": "2026-11-12T02:19:29.176094+00:00",
     "video_id": "1FurWDiK9A4"
+  },
+  {
+    "title": "Gemini 4 Carbon Is Here (Fully Tested)",
+    "channel": "Paul J Lipsky",
+    "company": "",
+    "published": "2026-11-10T16:04:52Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 18,
+    "views": 197064,
+    "stars": 5,
+    "note": "notes/2026-11-11_YTA_DsiYwAc.md",
+    "updated": "2026-11-15T00:30:26.058430+00:00",
+    "video_id": "YTA_DsiYwAc"
   },
   {
     "title": "Claude Fable 5.2 Just Changed Everything",
