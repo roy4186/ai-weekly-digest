@@ -2281,6 +2281,86 @@
       "note": "notes/2026-11-13_bm8x0hopWTU.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-15T00:31:48.057498+00:00"
+    },
+    "sujfmEOH8MQ": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【保存版】Runpod Pods入門。RTX 4090を借りて画像生成とLLMを動かす。料金の見方と止め方まで実演《ComfyUI・Ollama》",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 2379,
+      "duration_min": 16,
+      "published": "2026-11-15T00:00:33Z",
+      "stars": 5,
+      "note": "notes/2026-11-15_sujfmEOH8MQ.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-15T23:58:16.655667+00:00"
+    },
+    "tRIjsuBzMq8": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【最新アプデ】大型アプデで進化したGrok Bot 1.0を徹底解説！進化した点や注目すべき最新機能をGrok Botを使い込むプロが教えます",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 11662,
+      "duration_min": 19,
+      "published": "2026-11-15T09:00:21Z",
+      "stars": 4,
+      "note": "notes/2026-11-15_tRIjsuBzMq8.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-15T23:59:33.310727+00:00"
+    },
+    "uQWmKkrkQNM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【シリコンバレーAIの実態】BoxWorks参戦でNVIDIAジェンスン・フアンを生で見た。人型ロボが歩く夜のパーティーに潜入／アポなしAIハッカソン。中国とどっちが上？【シリコンバレー出張 前編】",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 1269,
+      "duration_min": 22,
+      "published": "2026-11-15T10:57:59Z",
+      "stars": 4,
+      "note": "notes/2026-11-15_uQWmKkrkQNM.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-16T00:11:06.192864+00:00"
+    },
+    "h76wUNmRqxc": {
+      "attempts": 0,
+      "status": "done",
+      "title": "NOTHING will be smarter than Fable 5.2...",
+      "channel": "Wes Roth",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 219038,
+      "duration_min": 16,
+      "published": "2026-11-10T00:02:58Z",
+      "stars": 4,
+      "note": "notes/2026-11-10_h76wUNmRqxc.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-16T00:12:25.905347+00:00"
+    },
+    "nU4S_q7HyxI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【Android】秋の大型アプデ＆Google純正Pixel Tagがキタ！",
+      "channel": "カズチャンネル/Kazu Channel",
+      "company": "",
+      "source": "discovery",
+      "query": "Gemini 新機能",
+      "views": 189882,
+      "duration_min": 14,
+      "published": "2026-11-14T03:00:13Z",
+      "stars": 4,
+      "note": "notes/2026-11-14_nU4S_q7HyxI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-16T00:13:48.502086+00:00"
     }
   },
   "api_hint": {
@@ -2289,8 +2369,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-14",
-    "minutes": 130.25
+    "date_pt": "2026-11-15",
+    "minutes": 88.11666666666666
   },
-  "last_run": "2026-11-15T00:31:48.058833+00:00"
+  "last_run": "2026-11-16T00:13:48.504053+00:00"
 }

@@ -1,5 +1,61 @@
 [
   {
+    "title": "【シリコンバレーAIの実態】BoxWorks参戦でNVIDIAジェンスン・フアンを生で見た。人型ロボが歩く夜のパーティーに潜入／アポなしAIハッカソン。中国とどっちが上？【シリコンバレー出張 前編】",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-15T10:57:59Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 22,
+    "views": 1269,
+    "stars": 4,
+    "note": "notes/2026-11-15_uQWmKkrkQNM.md",
+    "updated": "2026-11-16T00:11:06.192864+00:00",
+    "video_id": "uQWmKkrkQNM"
+  },
+  {
+    "title": "【最新アプデ】大型アプデで進化したGrok Bot 1.0を徹底解説！進化した点や注目すべき最新機能をGrok Botを使い込むプロが教えます",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-11-15T09:00:21Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 19,
+    "views": 11662,
+    "stars": 4,
+    "note": "notes/2026-11-15_tRIjsuBzMq8.md",
+    "updated": "2026-11-15T23:59:33.310727+00:00",
+    "video_id": "tRIjsuBzMq8"
+  },
+  {
+    "title": "【保存版】Runpod Pods入門。RTX 4090を借りて画像生成とLLMを動かす。料金の見方と止め方まで実演《ComfyUI・Ollama》",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-15T00:00:33Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 16,
+    "views": 2379,
+    "stars": 5,
+    "note": "notes/2026-11-15_sujfmEOH8MQ.md",
+    "updated": "2026-11-15T23:58:16.655667+00:00",
+    "video_id": "sujfmEOH8MQ"
+  },
+  {
+    "title": "【Android】秋の大型アプデ＆Google純正Pixel Tagがキタ！",
+    "channel": "カズチャンネル/Kazu Channel",
+    "company": "",
+    "published": "2026-11-14T03:00:13Z",
+    "source": "discovery",
+    "query": "Gemini 新機能",
+    "duration_min": 14,
+    "views": 189882,
+    "stars": 4,
+    "note": "notes/2026-11-14_nU4S_q7HyxI.md",
+    "updated": "2026-11-16T00:13:48.502086+00:00",
+    "video_id": "nU4S_q7HyxI"
+  },
+  {
     "title": "AI News: Things Will Never Be The Same",
     "channel": "Matt Wolfe",
     "company": "other",
@@ -474,6 +530,20 @@
     "note": "notes/2026-11-10_FNTz0CdqL6g.md",
     "updated": "2026-11-10T02:46:14.512174+00:00",
     "video_id": "FNTz0CdqL6g"
+  },
+  {
+    "title": "NOTHING will be smarter than Fable 5.2...",
+    "channel": "Wes Roth",
+    "company": "",
+    "published": "2026-11-10T00:02:58Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 16,
+    "views": 219038,
+    "stars": 4,
+    "note": "notes/2026-11-10_h76wUNmRqxc.md",
+    "updated": "2026-11-16T00:12:25.905347+00:00",
+    "video_id": "h76wUNmRqxc"
   },
   {
     "title": "Claude Fable 5.2 Just Dropped. It’s the World’s Best AI.",
