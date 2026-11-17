@@ -2361,6 +2361,70 @@
       "note": "notes/2026-11-14_nU4S_q7HyxI.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-16T00:13:48.502086+00:00"
+    },
+    "8DG3xwiIPag": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【サンフランシスコ対談】ソフトの次はロボット？SIerは消える？現地の起業家と語るAIの現在地｜btrax CEO ブランドン・ヒル × チャエン",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 2152,
+      "duration_min": 38,
+      "published": "2026-11-16T10:00:15Z",
+      "stars": 4,
+      "note": "notes/2026-11-16_8DG3xwiIPag.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-17T03:04:29.108522+00:00"
+    },
+    "DGh3xnqGjTA": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【デジタル庁が推奨】パワポ資料を80点にする直し方5選",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 16433,
+      "duration_min": 14,
+      "published": "2026-11-16T10:00:35Z",
+      "stars": 4,
+      "note": "notes/2026-11-16_DGh3xnqGjTA.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-17T03:05:53.758861+00:00"
+    },
+    "HD02f3-3c7E": {
+      "attempts": 0,
+      "status": "done",
+      "title": "The 6 NEW Claude Features to Get You Ahead of 99% in 2027",
+      "channel": "Tristen O'Brien",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 198304,
+      "duration_min": 14,
+      "published": "2026-11-10T13:00:38Z",
+      "stars": 4,
+      "note": "notes/2026-11-10_HD02f3-3c7E.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-17T03:06:59.395205+00:00"
+    },
+    "Sc6TriRAGnI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Gemini 4 Swarm is out of control...",
+      "channel": "Wes Roth",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 174765,
+      "duration_min": 30,
+      "published": "2026-11-13T14:16:35Z",
+      "stars": 5,
+      "note": "notes/2026-11-13_Sc6TriRAGnI.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-17T03:12:50.831880+00:00"
     }
   },
   "api_hint": {
@@ -2369,8 +2433,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-15",
-    "minutes": 88.11666666666666
+    "date_pt": "2026-11-16",
+    "minutes": 96.3
   },
-  "last_run": "2026-11-16T00:13:48.504053+00:00"
+  "last_run": "2026-11-17T03:12:50.834065+00:00"
 }

@@ -1,5 +1,33 @@
 [
   {
+    "title": "【デジタル庁が推奨】パワポ資料を80点にする直し方5選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-11-16T10:00:35Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 14,
+    "views": 16433,
+    "stars": 4,
+    "note": "notes/2026-11-16_DGh3xnqGjTA.md",
+    "updated": "2026-11-17T03:05:53.758861+00:00",
+    "video_id": "DGh3xnqGjTA"
+  },
+  {
+    "title": "【サンフランシスコ対談】ソフトの次はロボット？SIerは消える？現地の起業家と語るAIの現在地｜btrax CEO ブランドン・ヒル × チャエン",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-16T10:00:15Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 38,
+    "views": 2152,
+    "stars": 4,
+    "note": "notes/2026-11-16_8DG3xwiIPag.md",
+    "updated": "2026-11-17T03:04:29.108522+00:00",
+    "video_id": "8DG3xwiIPag"
+  },
+  {
     "title": "【シリコンバレーAIの実態】BoxWorks参戦でNVIDIAジェンスン・フアンを生で見た。人型ロボが歩く夜のパーティーに潜入／アポなしAIハッカソン。中国とどっちが上？【シリコンバレー出張 前編】",
     "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
     "company": "other",
@@ -82,6 +110,20 @@
     "note": "notes/2026-11-14_PkAmyub12K8.md",
     "updated": "2026-11-15T00:13:37.776967+00:00",
     "video_id": "PkAmyub12K8"
+  },
+  {
+    "title": "Gemini 4 Swarm is out of control...",
+    "channel": "Wes Roth",
+    "company": "",
+    "published": "2026-11-13T14:16:35Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 30,
+    "views": 174765,
+    "stars": 5,
+    "note": "notes/2026-11-13_Sc6TriRAGnI.md",
+    "updated": "2026-11-17T03:12:50.831880+00:00",
+    "video_id": "Sc6TriRAGnI"
   },
   {
     "title": "【速報】Googleから最強モデル「Gemini 4 Carbon」公開。Geminiが最新モデルに刷新、HydrogenとArgonまで含めて徹底解説。Claude・GPTと5モデル対決も",
@@ -488,6 +530,20 @@
     "note": "notes/2026-11-11_YTA_DsiYwAc.md",
     "updated": "2026-11-15T00:30:26.058430+00:00",
     "video_id": "YTA_DsiYwAc"
+  },
+  {
+    "title": "The 6 NEW Claude Features to Get You Ahead of 99% in 2027",
+    "channel": "Tristen O'Brien",
+    "company": "",
+    "published": "2026-11-10T13:00:38Z",
+    "source": "discovery",
+    "query": "Claude 新機能",
+    "duration_min": 14,
+    "views": 198304,
+    "stars": 4,
+    "note": "notes/2026-11-10_HD02f3-3c7E.md",
+    "updated": "2026-11-17T03:06:59.395205+00:00",
+    "video_id": "HD02f3-3c7E"
   },
   {
     "title": "Claude Fable 5.2 Just Changed Everything",
