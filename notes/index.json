@@ -1,5 +1,19 @@
 [
   {
+    "title": "OpenAI GPT-6.2 Astra is Here - It's Not What You Think",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2026-11-18T01:43:27Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 15,
+    "views": 2452,
+    "stars": 3,
+    "note": "notes/2026-11-18_JVHkb8PTMvc.md",
+    "updated": "2026-11-18T02:45:15.704191+00:00",
+    "video_id": "JVHkb8PTMvc"
+  },
+  {
     "title": "【デジタル庁が推奨】パワポ資料を80点にする直し方5選",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -294,6 +308,20 @@
     "video_id": "pvl3z_GyU2Y"
   },
   {
+    "title": "Anthropic Just Revealed How to Prompt Fable 5.2",
+    "channel": "Ben AI",
+    "company": "",
+    "published": "2026-11-11T13:31:56Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 14,
+    "views": 225730,
+    "stars": 4,
+    "note": "notes/2026-11-11_C45VVcCV9OY.md",
+    "updated": "2026-11-18T02:47:36.906547+00:00",
+    "video_id": "C45VVcCV9OY"
+  },
+  {
     "title": "【中国ロボット薬局の実態】フィジカルAI最前線。GALBOTは実店舗で実注文／アント系Robbyantの模擬薬局／AGIBOT売店はロボが店番／穹徹智能・Flexiv【中国出張 後編】",
     "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
     "company": "other",
@@ -530,6 +558,20 @@
     "note": "notes/2026-11-11_YTA_DsiYwAc.md",
     "updated": "2026-11-15T00:30:26.058430+00:00",
     "video_id": "YTA_DsiYwAc"
+  },
+  {
+    "title": "OpenAI опубликовала жуткие записи мыслей GPT-6 Astra: почему ИИ начал мешать тем, кто его проверяет",
+    "channel": "DenTrave",
+    "company": "",
+    "published": "2026-11-10T14:00:04Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 17,
+    "views": 294291,
+    "stars": 4,
+    "note": "notes/2026-11-10_pQbqpm4K7_Q.md",
+    "updated": "2026-11-18T02:46:22.241608+00:00",
+    "video_id": "pQbqpm4K7_Q"
   },
   {
     "title": "The 6 NEW Claude Features to Get You Ahead of 99% in 2027",
