@@ -2427,10 +2427,10 @@
       "updated": "2026-11-17T03:12:50.831880+00:00"
     },
     "q-Sp8mR2FSc": {
-      "attempts": 1,
+      "attempts": 2,
       "title": "【差がつく】子どもにAI使わせ「人生の選択肢」を広げさせるには？〇〇すると思考力が奪われます",
       "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-      "updated": "2026-11-18T02:43:59.827154+00:00",
+      "updated": "2026-11-19T01:58:19.028361+00:00",
       "status": "failed"
     },
     "JVHkb8PTMvc": {
@@ -2480,6 +2480,66 @@
       "note": "notes/2026-11-11_C45VVcCV9OY.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-18T02:47:36.906547+00:00"
+    },
+    "DuO15vzhXzo": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【神アプデ】Gemini NotebookのAIエージェント化で作る“自分専用のAI社員”",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 6187,
+      "duration_min": 11,
+      "published": "2026-11-18T08:30:02Z",
+      "stars": 5,
+      "note": "notes/2026-11-18_DuO15vzhXzo.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-19T02:04:02.891802+00:00"
+    },
+    "I7S78xWCyEk": {
+      "attempts": 1,
+      "title": "【最新】AI猛者のエージェントの使い方解説！AIのプロが実際にやっているエージェント環境をご紹介いたします",
+      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "updated": "2026-11-19T02:10:56.498065+00:00",
+      "status": "failed"
+    },
+    "kN5H09QYyqY": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【速報】ChatGPT最新モデルGPT-6.2 Astra・Sol公開。本当にClaude Fable 5.2を超えたのか？Opus 5.5・Gemini 4と5モデル比較で意外な結果に。使い分けも",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 4628,
+      "duration_min": 12,
+      "published": "2026-11-18T11:02:49Z",
+      "stars": 4,
+      "note": "notes/2026-11-18_kN5H09QYyqY.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-19T02:12:12.736048+00:00"
+    },
+    "-oA6oLxWpJg": {
+      "attempts": 1,
+      "title": "Insane AI Breakthroughs Nobody Is Talking About",
+      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "updated": "2026-11-19T02:20:44.506084+00:00",
+      "status": "failed"
+    },
+    "KPNQ4pmmAVo": {
+      "attempts": 1,
+      "title": "Salida a Bolsa de ANTHROPIC (Claude): La Última Trampa de la Burbuja IA",
+      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "updated": "2026-11-19T02:35:21.691342+00:00",
+      "status": "failed"
+    },
+    "xwNjD_T0D_k": {
+      "attempts": 1,
+      "title": "A Anthropic já fez história e agora vai fazer seu IPO",
+      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "updated": "2026-11-19T02:44:15.060044+00:00",
+      "status": "failed"
     }
   },
   "api_hint": {
@@ -2488,8 +2548,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-17",
-    "minutes": 45.483333333333334
+    "date_pt": "2026-11-18",
+    "minutes": 23.333333333333336
   },
-  "last_run": "2026-11-18T02:47:36.908919+00:00"
+  "last_run": "2026-11-19T02:44:15.062789+00:00"
 }
