@@ -2656,6 +2656,102 @@
       "note": "notes/2026-11-20_cpIlQK6p9cY.md",
       "model": "gemini-3.8-flash",
       "updated": "2026-11-20T02:28:44.665483+00:00"
+    },
+    "Mbk95mFTNnU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【超簡単】AI猛者のMuse活用事例5選！知ってるだけで超得するMuseの神活用法をご紹介します",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 24883,
+      "duration_min": 17,
+      "published": "2026-11-20T09:00:33Z",
+      "stars": 4,
+      "note": "notes/2026-11-20_Mbk95mFTNnU.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-21T01:35:38.766091+00:00"
+    },
+    "0RiY6dGqXxk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【シリコンバレーのリアル】フィジカルAI最前線。無人のWaymoが日常／現地ハッカソン潜入／新型Waymoに乗る／話し相手ロボットAbi／夜のFigure本社へ【シリコンバレー出張 後編】",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 1338,
+      "duration_min": 28,
+      "published": "2026-11-20T10:43:21Z",
+      "stars": 4,
+      "note": "notes/2026-11-20_0RiY6dGqXxk.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-21T01:39:16.524800+00:00"
+    },
+    "5UKQ1hC1OkU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【速報】Geminiが超進化！Astra6.2も出たし課金オススメ最強AIはどこか体験ベースで教えるで！",
+      "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 55367,
+      "duration_min": 39,
+      "published": "2026-11-20T13:14:06Z",
+      "stars": 4,
+      "note": "notes/2026-11-20_5UKQ1hC1OkU.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-21T01:46:26.613557+00:00"
+    },
+    "wqNIzUmNt9M": {
+      "attempts": 0,
+      "status": "done",
+      "title": "AI News: This Is The Make or Break Week!!",
+      "channel": "Matt Wolfe",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 43521,
+      "duration_min": 33,
+      "published": "2026-11-20T19:00:16Z",
+      "stars": 5,
+      "note": "notes/2026-11-21_wqNIzUmNt9M.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-21T01:52:33.304056+00:00"
+    },
+    "2r-lgy94M_s": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic IPO: What investors are really betting on",
+      "channel": "Sky News",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 333787,
+      "duration_min": 8,
+      "published": "2026-11-18T16:30:16Z",
+      "stars": 5,
+      "note": "notes/2026-11-19_2r-lgy94M_s.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-21T01:55:21.029662+00:00"
+    },
+    "9is06cQ315s": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Stop Paying for Claude Code(Use it for FREE!)",
+      "channel": "Ishan Sharma",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 240312,
+      "duration_min": 11,
+      "published": "2026-11-16T12:30:54Z",
+      "stars": 4,
+      "note": "notes/2026-11-16_9is06cQ315s.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-21T01:57:42.218236+00:00"
     }
   },
   "api_hint": {
@@ -2664,8 +2760,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-19",
-    "minutes": 239.95
+    "date_pt": "2026-11-20",
+    "minutes": 136.35
   },
-  "last_run": "2026-11-20T02:28:44.667166+00:00"
+  "last_run": "2026-11-21T01:57:42.220473+00:00"
 }
