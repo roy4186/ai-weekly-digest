@@ -2752,6 +2752,54 @@
       "note": "notes/2026-11-16_9is06cQ315s.md",
       "model": "gemini-3.8-flash",
       "updated": "2026-11-21T01:57:42.218236+00:00"
+    },
+    "7mPWvn0q6j8": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【Anthropic上場】Claudeの会社は買うべきか？バブル崩壊か？AI研修導入社数No.1・Claude Codeを使い倒すプロが現場目線で徹底解説。時価総額約200兆円、この1本で全部わかる",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 1604,
+      "duration_min": 30,
+      "published": "2026-11-21T09:10:03Z",
+      "stars": 4,
+      "note": "notes/2026-11-21_7mPWvn0q6j8.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-22T00:27:47.959827+00:00"
+    },
+    "82Xv_bPVtpU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Bernie Sanders Grills Claude AI Over Data Privacy And Surveillance In Viral Anthropic Conversation",
+      "channel": "CRUX",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 1247281,
+      "duration_min": 9,
+      "published": "2026-11-16T10:30:20Z",
+      "stars": 4,
+      "note": "notes/2026-11-16_82Xv_bPVtpU.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-11-22T00:32:31.388805+00:00"
+    },
+    "5eON_8rgKzk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Gemini 4 Neon is ridiculous...",
+      "channel": "Matthew Berman",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 247945,
+      "duration_min": 10,
+      "published": "2026-11-20T02:37:36Z",
+      "stars": 5,
+      "note": "notes/2026-11-20_5eON_8rgKzk.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-22T00:37:13.426919+00:00"
     }
   },
   "api_hint": {
@@ -2760,8 +2808,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-20",
-    "minutes": 136.35
+    "date_pt": "2026-11-21",
+    "minutes": 49.0
   },
-  "last_run": "2026-11-21T01:57:42.220473+00:00"
+  "last_run": "2026-11-22T00:37:13.428710+00:00"
 }
