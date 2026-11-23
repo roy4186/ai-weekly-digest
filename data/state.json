@@ -2800,6 +2800,70 @@
       "note": "notes/2026-11-20_5eON_8rgKzk.md",
       "model": "gemini-3.6-flash",
       "updated": "2026-11-22T00:37:13.426919+00:00"
+    },
+    "7FBUYXG5PCM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Claude Codeを裏で支えるAWSのProject Rainierを徹底解説！AWSとClaude Codeを連携させる方法や使い方もお見せします",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 7669,
+      "duration_min": 26,
+      "published": "2026-11-22T09:00:21Z",
+      "stars": 4,
+      "note": "notes/2026-11-22_7FBUYXG5PCM.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-23T01:04:08.702918+00:00"
+    },
+    "c4jqad45tVM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【修正・追加も簡単】Muse「Spaces機能」で仕事アプリを無料作成",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 3591,
+      "duration_min": 17,
+      "published": "2026-11-22T12:24:03Z",
+      "stars": 4,
+      "note": "notes/2026-11-22_c4jqad45tVM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-23T01:06:58.707930+00:00"
+    },
+    "GaXWRlHnzgc": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic's $1.4 Trillion Bubble?",
+      "channel": "FinnovationZ by Prasad",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 482617,
+      "duration_min": 18,
+      "published": "2026-11-19T16:22:44Z",
+      "stars": 4,
+      "note": "notes/2026-11-20_GaXWRlHnzgc.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-23T01:09:22.614541+00:00"
+    },
+    "OMfU5iq8Eik": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)",
+      "channel": "Jay E | RoboNuggets",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 317239,
+      "duration_min": 15,
+      "published": "2026-11-22T00:50:09Z",
+      "stars": 4,
+      "note": "notes/2026-11-22_OMfU5iq8Eik.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-23T01:10:40.340421+00:00"
     }
   },
   "api_hint": {
@@ -2808,8 +2872,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-21",
-    "minutes": 49.0
+    "date_pt": "2026-11-22",
+    "minutes": 77.01666666666667
   },
-  "last_run": "2026-11-22T00:37:13.428710+00:00"
+  "last_run": "2026-11-23T01:10:40.342076+00:00"
 }
