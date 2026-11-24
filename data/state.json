@@ -2864,6 +2864,54 @@
       "note": "notes/2026-11-22_OMfU5iq8Eik.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-23T01:10:40.340421+00:00"
+    },
+    "MpsO8Ds8uyo": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 19754,
+      "duration_min": 12,
+      "published": "2026-11-23T20:02:15Z",
+      "stars": 5,
+      "note": "notes/2026-11-24_MpsO8Ds8uyo.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-24T04:54:52.710482+00:00"
+    },
+    "FK_9h7nJ11w": {
+      "attempts": 0,
+      "status": "done",
+      "title": "O MAIOR IPO DA HISTÓRIA: por que eu NÃO coloco 1 real na Anthropic",
+      "channel": "Investidor Sardinha l Raul Sena",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 371326,
+      "duration_min": 28,
+      "published": "2026-11-21T22:56:43Z",
+      "stars": 3,
+      "note": "notes/2026-11-22_FK_9h7nJ11w.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-24T05:01:23.118023+00:00"
+    },
+    "UcEtgDu2t4U": {
+      "attempts": 0,
+      "status": "done",
+      "title": "OpenAI is starting to panic",
+      "channel": "Mo Bitar",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 329479,
+      "duration_min": 13,
+      "published": "2026-11-17T11:00:08Z",
+      "stars": 4,
+      "note": "notes/2026-11-17_UcEtgDu2t4U.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-11-24T05:09:22.160574+00:00"
     }
   },
   "api_hint": {
@@ -2872,8 +2920,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-22",
-    "minutes": 77.01666666666667
+    "date_pt": "2026-11-23",
+    "minutes": 52.4
   },
-  "last_run": "2026-11-23T01:10:40.342076+00:00"
+  "last_run": "2026-11-24T05:09:22.163145+00:00"
 }

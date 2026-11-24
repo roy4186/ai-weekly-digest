@@ -1,5 +1,19 @@
 [
   {
+    "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-11-23T20:02:15Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 12,
+    "views": 19754,
+    "stars": 5,
+    "note": "notes/2026-11-24_MpsO8Ds8uyo.md",
+    "updated": "2026-11-24T04:54:52.710482+00:00",
+    "video_id": "MpsO8Ds8uyo"
+  },
+  {
     "title": "【修正・追加も簡単】Muse「Spaces機能」で仕事アプリを無料作成",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -40,6 +54,20 @@
     "note": "notes/2026-11-22_OMfU5iq8Eik.md",
     "updated": "2026-11-23T01:10:40.340421+00:00",
     "video_id": "OMfU5iq8Eik"
+  },
+  {
+    "title": "O MAIOR IPO DA HISTÓRIA: por que eu NÃO coloco 1 real na Anthropic",
+    "channel": "Investidor Sardinha l Raul Sena",
+    "company": "",
+    "published": "2026-11-21T22:56:43Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 28,
+    "views": 371326,
+    "stars": 3,
+    "note": "notes/2026-11-22_FK_9h7nJ11w.md",
+    "updated": "2026-11-24T05:01:23.118023+00:00",
+    "video_id": "FK_9h7nJ11w"
   },
   {
     "title": "【Anthropic上場】Claudeの会社は買うべきか？バブル崩壊か？AI研修導入社数No.1・Claude Codeを使い倒すプロが現場目線で徹底解説。時価総額約200兆円、この1本で全部わかる",
@@ -306,6 +334,20 @@
     "note": "notes/2026-11-17_q-Sp8mR2FSc.md",
     "updated": "2026-11-20T01:50:07.308497+00:00",
     "video_id": "q-Sp8mR2FSc"
+  },
+  {
+    "title": "OpenAI is starting to panic",
+    "channel": "Mo Bitar",
+    "company": "",
+    "published": "2026-11-17T11:00:08Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 13,
+    "views": 329479,
+    "stars": 4,
+    "note": "notes/2026-11-17_UcEtgDu2t4U.md",
+    "updated": "2026-11-24T05:09:22.160574+00:00",
+    "video_id": "UcEtgDu2t4U"
   },
   {
     "title": "Salida a Bolsa de ANTHROPIC (Claude): La Última Trampa de la Burbuja IA",
