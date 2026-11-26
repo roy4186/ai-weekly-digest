@@ -2946,10 +2946,10 @@
       "updated": "2026-11-25T03:34:51.849634+00:00"
     },
     "OGqqtKyEfJc": {
-      "attempts": 1,
+      "attempts": 2,
       "title": "【保存版】地味だけどコレ全部やったら「マジで勝てる」AI副業術をまとめたので大公開します",
       "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-      "updated": "2026-11-25T03:42:51.890339+00:00",
+      "updated": "2026-11-26T02:57:10.559655+00:00",
       "status": "failed"
     },
     "5p8CdiQGqV4": {
@@ -2969,10 +2969,10 @@
       "updated": "2026-11-25T03:44:02.745675+00:00"
     },
     "K8rdrWQRd20": {
-      "attempts": 1,
+      "attempts": 2,
       "title": "The brain helped us build AI. Now AI is explaining the brain.",
       "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-      "updated": "2026-11-25T03:51:48.152915+00:00",
+      "updated": "2026-11-26T03:04:28.182090+00:00",
       "status": "failed"
     },
     "1u0hTd86_HU": {
@@ -3022,6 +3022,70 @@
       "note": "notes/2026-11-19_ZTQ_c6Rq85o.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-25T03:54:58.006712+00:00"
+    },
+    "hwz-BcQ3mCE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "AIを学ぶならこの講座は必見！AI時代にUdemyで学ぶ4つのステップをAIのプロが教えます",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 7903,
+      "duration_min": 17,
+      "published": "2026-11-25T09:00:35Z",
+      "stars": 4,
+      "note": "notes/2026-11-25_hwz-BcQ3mCE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-26T03:05:52.643906+00:00"
+    },
+    "WN5O4vWCa54": {
+      "attempts": 0,
+      "status": "done",
+      "title": "5 developer tips for working with Gemini 4",
+      "channel": "Google for Developers",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 9606,
+      "duration_min": 4,
+      "published": "2026-11-25T20:00:15Z",
+      "stars": 4,
+      "note": "notes/2026-11-26_WN5O4vWCa54.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-26T03:07:16.102471+00:00"
+    },
+    "EuOg5f_Egns": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Everything new in Claude this month",
+      "channel": "Claude",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 399988,
+      "duration_min": 4,
+      "published": "2026-11-23T16:56:38Z",
+      "stars": 1,
+      "note": "notes/2026-11-24_EuOg5f_Egns.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-26T03:07:40.186661+00:00"
+    },
+    "81Jg17dQz1A": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+      "channel": "Ben AI",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 258015,
+      "duration_min": 19,
+      "published": "2026-11-21T15:23:12Z",
+      "stars": 4,
+      "note": "notes/2026-11-22_81Jg17dQz1A.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-26T03:08:13.500426+00:00"
     }
   },
   "api_hint": {
@@ -3030,8 +3094,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-24",
-    "minutes": 72.74999999999999
+    "date_pt": "2026-11-25",
+    "minutes": 44.43333333333334
   },
-  "last_run": "2026-11-25T03:54:58.008497+00:00"
+  "last_run": "2026-11-26T03:08:13.502236+00:00"
 }

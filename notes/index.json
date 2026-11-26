@@ -1,5 +1,33 @@
 [
   {
+    "title": "5 developer tips for working with Gemini 4",
+    "channel": "Google for Developers",
+    "company": "google",
+    "published": "2026-11-25T20:00:15Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 4,
+    "views": 9606,
+    "stars": 4,
+    "note": "notes/2026-11-26_WN5O4vWCa54.md",
+    "updated": "2026-11-26T03:07:16.102471+00:00",
+    "video_id": "WN5O4vWCa54"
+  },
+  {
+    "title": "AIを学ぶならこの講座は必見！AI時代にUdemyで学ぶ4つのステップをAIのプロが教えます",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-11-25T09:00:35Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 17,
+    "views": 7903,
+    "stars": 4,
+    "note": "notes/2026-11-25_hwz-BcQ3mCE.md",
+    "updated": "2026-11-26T03:05:52.643906+00:00",
+    "video_id": "hwz-BcQ3mCE"
+  },
+  {
     "title": "Experiment with SVG & 3D Design with the Codex Plugin",
     "channel": "OpenAI",
     "company": "openai",
@@ -84,6 +112,20 @@
     "video_id": "MpsO8Ds8uyo"
   },
   {
+    "title": "Everything new in Claude this month",
+    "channel": "Claude",
+    "company": "",
+    "published": "2026-11-23T16:56:38Z",
+    "source": "discovery",
+    "query": "Claude 新機能",
+    "duration_min": 4,
+    "views": 399988,
+    "stars": 1,
+    "note": "notes/2026-11-24_EuOg5f_Egns.md",
+    "updated": "2026-11-26T03:07:40.186661+00:00",
+    "video_id": "EuOg5f_Egns"
+  },
+  {
     "title": "【修正・追加も簡単】Muse「Spaces機能」で仕事アプリを無料作成",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -138,6 +180,20 @@
     "note": "notes/2026-11-22_FK_9h7nJ11w.md",
     "updated": "2026-11-24T05:01:23.118023+00:00",
     "video_id": "FK_9h7nJ11w"
+  },
+  {
+    "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+    "channel": "Ben AI",
+    "company": "",
+    "published": "2026-11-21T15:23:12Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 19,
+    "views": 258015,
+    "stars": 4,
+    "note": "notes/2026-11-22_81Jg17dQz1A.md",
+    "updated": "2026-11-26T03:08:13.500426+00:00",
+    "video_id": "81Jg17dQz1A"
   },
   {
     "title": "【Anthropic上場】Claudeの会社は買うべきか？バブル崩壊か？AI研修導入社数No.1・Claude Codeを使い倒すプロが現場目線で徹底解説。時価総額約200兆円、この1本で全部わかる",
