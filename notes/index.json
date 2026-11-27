@@ -1,5 +1,19 @@
 [
   {
+    "title": "Claude Codeで作ったアプリ、どうやって公開する？AWSで実際にやってみた",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-26T10:00:27Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 15,
+    "views": 3117,
+    "stars": 4,
+    "note": "notes/2026-11-26_SzoxTzmLXXo.md",
+    "updated": "2026-11-27T02:54:22.765190+00:00",
+    "video_id": "SzoxTzmLXXo"
+  },
+  {
     "title": "5 developer tips for working with Gemini 4",
     "channel": "Google for Developers",
     "company": "google",
@@ -42,6 +56,20 @@
     "video_id": "1u0hTd86_HU"
   },
   {
+    "title": "How AI is finding the hidden rules of the human brain",
+    "channel": "Google DeepMind",
+    "company": "google",
+    "published": "2026-11-24T17:51:08Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 43,
+    "views": 85865,
+    "stars": 4,
+    "note": "notes/2026-11-25_K8rdrWQRd20.md",
+    "updated": "2026-11-27T02:53:09.078885+00:00",
+    "video_id": "K8rdrWQRd20"
+  },
+  {
     "title": "Conheça o novíssimo ChatGPT Modo Voz.",
     "channel": "OpenAI",
     "company": "openai",
@@ -54,6 +82,20 @@
     "note": "notes/2026-11-24_5p8CdiQGqV4.md",
     "updated": "2026-11-25T03:44:02.745675+00:00",
     "video_id": "5p8CdiQGqV4"
+  },
+  {
+    "title": "【保存版】地味だけどコレ全部やったら「マジで勝てる」AI副業術をまとめたので大公開します",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-11-24T11:18:40Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 59,
+    "views": 81147,
+    "stars": 4,
+    "note": "notes/2026-11-24_OGqqtKyEfJc.md",
+    "updated": "2026-11-27T02:51:48.849727+00:00",
+    "video_id": "OGqqtKyEfJc"
   },
   {
     "title": "【最新AIモデル対応】AIの視点を広げる「一言プロンプト」TOP7",
@@ -110,6 +152,20 @@
     "note": "notes/2026-11-24_MpsO8Ds8uyo.md",
     "updated": "2026-11-24T04:54:52.710482+00:00",
     "video_id": "MpsO8Ds8uyo"
+  },
+  {
+    "title": "Opus just lost to the last company you'd expect...",
+    "channel": "Fireship",
+    "company": "",
+    "published": "2026-11-23T19:14:30Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 5,
+    "views": 1624243,
+    "stars": 4,
+    "note": "notes/2026-11-24_jP9yjEDlc4k.md",
+    "updated": "2026-11-27T02:54:57.774477+00:00",
+    "video_id": "jP9yjEDlc4k"
   },
   {
     "title": "Everything new in Claude this month",
@@ -208,6 +264,20 @@
     "note": "notes/2026-11-21_7mPWvn0q6j8.md",
     "updated": "2026-11-22T00:27:47.959827+00:00",
     "video_id": "7mPWvn0q6j8"
+  },
+  {
+    "title": "Did Claude Just Prove The Riemann Hypothesis?",
+    "channel": "SciencePetr",
+    "company": "",
+    "published": "2026-11-21T04:00:15Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 13,
+    "views": 588546,
+    "stars": 5,
+    "note": "notes/2026-11-21_p0dPPhzRBm4.md",
+    "updated": "2026-11-27T02:55:24.023310+00:00",
+    "video_id": "p0dPPhzRBm4"
   },
   {
     "title": "AI News: This Is The Make or Break Week!!",
