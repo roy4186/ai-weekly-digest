@@ -1,5 +1,47 @@
 [
   {
+    "title": "【2ヶ月使った結果】破格なのに実務で役立つJevの超基礎から活用術を教えます",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-11-27T12:00:27Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 46,
+    "views": 34521,
+    "stars": 4,
+    "note": "notes/2026-11-27_ll9hWDykAM0.md",
+    "updated": "2026-11-28T02:43:35.893698+00:00",
+    "video_id": "ll9hWDykAM0"
+  },
+  {
+    "title": "Google Geminiの機能「Task」を徹底解説！Museや他のAI秘書ツールと比較してプロ目線でお話しします",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-11-27T09:07:22Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 19,
+    "views": 17007,
+    "stars": 4,
+    "note": "notes/2026-11-27_hkq-1j4uN_c.md",
+    "updated": "2026-11-28T02:42:14.539198+00:00",
+    "video_id": "hkq-1j4uN_c"
+  },
+  {
+    "title": "【保存版】Gemini Notebookだけで資料の素材を作らせる成果物9選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-11-27T08:30:12Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 17,
+    "views": 3049,
+    "stars": 3,
+    "note": "notes/2026-11-27_ex20CbL_qSI.md",
+    "updated": "2026-11-28T02:40:51.854397+00:00",
+    "video_id": "ex20CbL_qSI"
+  },
+  {
     "title": "Claude Codeで作ったアプリ、どうやって公開する？AWSで実際にやってみた",
     "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
     "company": "other",
@@ -12,6 +54,20 @@
     "note": "notes/2026-11-26_SzoxTzmLXXo.md",
     "updated": "2026-11-27T02:54:22.765190+00:00",
     "video_id": "SzoxTzmLXXo"
+  },
+  {
+    "title": "Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know",
+    "channel": "Christian Peverelli",
+    "company": "",
+    "published": "2026-11-26T03:52:38Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 6,
+    "views": 539430,
+    "stars": 4,
+    "note": "notes/2026-11-26_0A3OMo4radM.md",
+    "updated": "2026-11-28T02:46:21.046268+00:00",
+    "video_id": "0A3OMo4radM"
   },
   {
     "title": "5 developer tips for working with Gemini 4",
@@ -292,6 +348,20 @@
     "note": "notes/2026-11-21_wqNIzUmNt9M.md",
     "updated": "2026-11-21T01:52:33.304056+00:00",
     "video_id": "wqNIzUmNt9M"
+  },
+  {
+    "title": "Where was Google hiding this?",
+    "channel": "Theo - t3․gg",
+    "company": "",
+    "published": "2026-11-20T15:40:19Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 32,
+    "views": 553035,
+    "stars": 5,
+    "note": "notes/2026-11-21_HQlk9RGx2dk.md",
+    "updated": "2026-11-28T02:45:08.680149+00:00",
+    "video_id": "HQlk9RGx2dk"
   },
   {
     "title": "【速報】Geminiが超進化！Astra6.2も出たし課金オススメ最強AIはどこか体験ベースで教えるで！",

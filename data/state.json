@@ -3152,6 +3152,86 @@
       "note": "notes/2026-11-21_p0dPPhzRBm4.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-27T02:55:24.023310+00:00"
+    },
+    "ex20CbL_qSI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【保存版】Gemini Notebookだけで資料の素材を作らせる成果物9選",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 3049,
+      "duration_min": 17,
+      "published": "2026-11-27T08:30:12Z",
+      "stars": 3,
+      "note": "notes/2026-11-27_ex20CbL_qSI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-28T02:40:51.854397+00:00"
+    },
+    "hkq-1j4uN_c": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Google Geminiの機能「Task」を徹底解説！Museや他のAI秘書ツールと比較してプロ目線でお話しします",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 17007,
+      "duration_min": 19,
+      "published": "2026-11-27T09:07:22Z",
+      "stars": 4,
+      "note": "notes/2026-11-27_hkq-1j4uN_c.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-28T02:42:14.539198+00:00"
+    },
+    "ll9hWDykAM0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【2ヶ月使った結果】破格なのに実務で役立つJevの超基礎から活用術を教えます",
+      "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 34521,
+      "duration_min": 46,
+      "published": "2026-11-27T12:00:27Z",
+      "stars": 4,
+      "note": "notes/2026-11-27_ll9hWDykAM0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-28T02:43:35.893698+00:00"
+    },
+    "HQlk9RGx2dk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Where was Google hiding this?",
+      "channel": "Theo - t3․gg",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 553035,
+      "duration_min": 32,
+      "published": "2026-11-20T15:40:19Z",
+      "stars": 5,
+      "note": "notes/2026-11-21_HQlk9RGx2dk.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-28T02:45:08.680149+00:00"
+    },
+    "0A3OMo4radM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know",
+      "channel": "Christian Peverelli",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 539430,
+      "duration_min": 6,
+      "published": "2026-11-26T03:52:38Z",
+      "stars": 4,
+      "note": "notes/2026-11-26_0A3OMo4radM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-28T02:46:21.046268+00:00"
     }
   },
   "api_hint": {
@@ -3160,8 +3240,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-26",
-    "minutes": 134.13333333333333
+    "date_pt": "2026-11-27",
+    "minutes": 120.35
   },
-  "last_run": "2026-11-27T02:55:24.025160+00:00"
+  "last_run": "2026-11-28T02:46:21.048033+00:00"
 }
