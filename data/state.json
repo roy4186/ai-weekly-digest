@@ -3232,6 +3232,54 @@
       "note": "notes/2026-11-26_0A3OMo4radM.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-11-28T02:46:21.046268+00:00"
+    },
+    "Gnisrhmtt8k": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【速報】Claude Duetが日本でも公開！Claude版のAI秘書「Duet」の使い方と特徴をAIのプロが徹底解説します",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 12332,
+      "duration_min": 25,
+      "published": "2026-11-28T09:00:22Z",
+      "stars": 3,
+      "note": "notes/2026-11-28_Gnisrhmtt8k.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-29T01:15:51.442456+00:00"
+    },
+    "t4GOIyjT7_I": {
+      "attempts": 0,
+      "status": "done",
+      "title": "OpenAI and Anthropic Are Shutting Down AI",
+      "channel": "House of El: AI",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 551025,
+      "duration_min": 20,
+      "published": "2026-11-27T15:00:09Z",
+      "stars": 4,
+      "note": "notes/2026-11-28_t4GOIyjT7_I.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-29T01:17:09.206346+00:00"
+    },
+    "PMnxDlD7mVw": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic acaba de lanzar 12 funciones de Claude",
+      "channel": "Benjamín Cordero",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 549964,
+      "duration_min": 17,
+      "published": "2026-11-26T16:54:01Z",
+      "stars": 5,
+      "note": "notes/2026-11-27_PMnxDlD7mVw.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-11-29T01:18:24.737969+00:00"
     }
   },
   "api_hint": {
@@ -3240,8 +3288,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-11-27",
-    "minutes": 120.35
+    "date_pt": "2026-11-28",
+    "minutes": 61.4
   },
-  "last_run": "2026-11-28T02:46:21.048033+00:00"
+  "last_run": "2026-11-29T01:18:24.740833+00:00"
 }

@@ -1,5 +1,33 @@
 [
   {
+    "title": "【速報】Claude Duetが日本でも公開！Claude版のAI秘書「Duet」の使い方と特徴をAIのプロが徹底解説します",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-11-28T09:00:22Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 25,
+    "views": 12332,
+    "stars": 3,
+    "note": "notes/2026-11-28_Gnisrhmtt8k.md",
+    "updated": "2026-11-29T01:15:51.442456+00:00",
+    "video_id": "Gnisrhmtt8k"
+  },
+  {
+    "title": "OpenAI and Anthropic Are Shutting Down AI",
+    "channel": "House of El: AI",
+    "company": "",
+    "published": "2026-11-27T15:00:09Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 20,
+    "views": 551025,
+    "stars": 4,
+    "note": "notes/2026-11-28_t4GOIyjT7_I.md",
+    "updated": "2026-11-29T01:17:09.206346+00:00",
+    "video_id": "t4GOIyjT7_I"
+  },
+  {
     "title": "【2ヶ月使った結果】破格なのに実務で役立つJevの超基礎から活用術を教えます",
     "channel": "AI仙人 【AI歴10年・ガチADHD男】",
     "company": "other",
@@ -40,6 +68,20 @@
     "note": "notes/2026-11-27_ex20CbL_qSI.md",
     "updated": "2026-11-28T02:40:51.854397+00:00",
     "video_id": "ex20CbL_qSI"
+  },
+  {
+    "title": "Anthropic acaba de lanzar 12 funciones de Claude",
+    "channel": "Benjamín Cordero",
+    "company": "",
+    "published": "2026-11-26T16:54:01Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 17,
+    "views": 549964,
+    "stars": 5,
+    "note": "notes/2026-11-27_PMnxDlD7mVw.md",
+    "updated": "2026-11-29T01:18:24.737969+00:00",
+    "video_id": "PMnxDlD7mVw"
   },
   {
     "title": "Claude Codeで作ったアプリ、どうやって公開する？AWSで実際にやってみた",
