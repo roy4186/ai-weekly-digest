@@ -1,5 +1,33 @@
 [
   {
+    "title": "【今更聞けない】Geminiの神機能「スキル」入門書｜仕事が丸ごと終わる厳選7選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-01T08:30:08Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 20,
+    "views": 152,
+    "stars": 5,
+    "note": "notes/2026-12-01_b5kZmAXvvT8.md",
+    "updated": "2026-12-01T09:25:18.827550+00:00",
+    "video_id": "b5kZmAXvvT8"
+  },
+  {
+    "title": "会議する人は絶対これ使ってほしい｜ずっと愛用している文字起こしツールNottaのハードウェア「Notta Memo Pro」を使ってみた【スマホとの違い・Claude Code×CLIが最強】",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-11-30T11:06:20Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 12,
+    "views": 1734,
+    "stars": 5,
+    "note": "notes/2026-11-30_H889Gzi3cSo.md",
+    "updated": "2026-12-01T09:24:46.346424+00:00",
+    "video_id": "H889Gzi3cSo"
+  },
+  {
     "title": "【全プラン対応表】Gemini 4「Hydrogen・Neon・Carbon」使い分け完全ガイド",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -54,6 +82,20 @@
     "note": "notes/2026-11-28_Gnisrhmtt8k.md",
     "updated": "2026-11-29T01:15:51.442456+00:00",
     "video_id": "Gnisrhmtt8k"
+  },
+  {
+    "title": "Anthropic Just Killed AI Agents - EVERYTHING You Need to Know",
+    "channel": "Christian Peverelli",
+    "company": "",
+    "published": "2026-11-28T03:30:39Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 8,
+    "views": 467242,
+    "stars": 4,
+    "note": "notes/2026-11-28_fBSI3HLoxWc.md",
+    "updated": "2026-12-01T09:28:00.577694+00:00",
+    "video_id": "fBSI3HLoxWc"
   },
   {
     "title": "OpenAI and Anthropic Are Shutting Down AI",
@@ -138,6 +180,20 @@
     "note": "notes/2026-11-27_PMnxDlD7mVw.md",
     "updated": "2026-11-29T01:18:24.737969+00:00",
     "video_id": "PMnxDlD7mVw"
+  },
+  {
+    "title": "บุก Google Office ส่อง Gemini Enterprise ทำงานจริง เปลี่ยนโลกไปแค่ไหน? | Next Move Ep. 04",
+    "channel": "Future Trends ",
+    "company": "",
+    "published": "2026-11-26T11:00:01Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 21,
+    "views": 471672,
+    "stars": 4,
+    "note": "notes/2026-11-26_Thl2JgINMdA.md",
+    "updated": "2026-12-01T09:26:39.511377+00:00",
+    "video_id": "Thl2JgINMdA"
   },
   {
     "title": "Claude Codeで作ったアプリ、どうやって公開する？AWSで実際にやってみた",
