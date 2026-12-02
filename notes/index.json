@@ -1,5 +1,61 @@
 [
   {
+    "title": "【実演解説】Gemini 4 NeonでAntigravityが覚醒？！最新のAntigravityを使って開発をする方法を実際にお見せします！",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-12-02T09:00:29Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 28,
+    "views": 9344,
+    "stars": 4,
+    "note": "notes/2026-12-02_G4g6znBfeKw.md",
+    "updated": "2026-12-02T16:09:42.764405+00:00",
+    "video_id": "G4g6znBfeKw"
+  },
+  {
+    "title": "Cooking with Codex: Ep. 2",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-01T19:24:18Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 7,
+    "views": 20144,
+    "stars": 4,
+    "note": "notes/2026-12-02_JlOGuapN_5k.md",
+    "updated": "2026-12-02T16:09:01.637783+00:00",
+    "video_id": "JlOGuapN_5k"
+  },
+  {
+    "title": "CellGemma: Simulating how cells respond to drugs",
+    "channel": "Google DeepMind",
+    "company": "google",
+    "published": "2026-12-01T17:05:42Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 4,
+    "views": 81997,
+    "stars": 5,
+    "note": "notes/2026-12-02_OMJP67YRNXc.md",
+    "updated": "2026-12-02T16:08:38.471661+00:00",
+    "video_id": "OMJP67YRNXc"
+  },
+  {
+    "title": "【初心者に多い】アカ凍結や情報漏洩リスク、実は危険なAIの使い方を実体験ベースで教える",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-12-01T11:00:09Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 51,
+    "views": 81568,
+    "stars": 4,
+    "note": "notes/2026-12-01_IL3Hglo5wgQ.md",
+    "updated": "2026-12-02T16:07:30.898934+00:00",
+    "video_id": "IL3Hglo5wgQ"
+  },
+  {
     "title": "【今更聞けない】Geminiの神機能「スキル」入門書｜仕事が丸ごと終わる厳選7選",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -98,6 +154,20 @@
     "video_id": "fBSI3HLoxWc"
   },
   {
+    "title": "I Banned the Letter \"E\" From ChatGPT and Gemini… 💀",
+    "channel": "PROMPT PANIC",
+    "company": "",
+    "published": "2026-11-27T18:33:02Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 5,
+    "views": 345973,
+    "stars": 3,
+    "note": "notes/2026-11-28_YdpnBI13u8g.md",
+    "updated": "2026-12-02T16:10:52.854869+00:00",
+    "video_id": "YdpnBI13u8g"
+  },
+  {
     "title": "OpenAI and Anthropic Are Shutting Down AI",
     "channel": "House of El: AI",
     "company": "",
@@ -166,6 +236,20 @@
     "note": "notes/2026-11-27_ex20CbL_qSI.md",
     "updated": "2026-11-28T02:40:51.854397+00:00",
     "video_id": "ex20CbL_qSI"
+  },
+  {
+    "title": "Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)",
+    "channel": "AI Edge",
+    "company": "",
+    "published": "2026-11-26T17:20:21Z",
+    "source": "discovery",
+    "query": "Claude 新機能",
+    "duration_min": 19,
+    "views": 319779,
+    "stars": 5,
+    "note": "notes/2026-11-27_cl_kxZi5gBk.md",
+    "updated": "2026-12-02T16:11:24.263634+00:00",
+    "video_id": "cl_kxZi5gBk"
   },
   {
     "title": "Anthropic acaba de lanzar 12 funciones de Claude",

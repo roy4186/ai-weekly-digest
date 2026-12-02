@@ -3424,6 +3424,102 @@
       "note": "notes/2026-11-28_fBSI3HLoxWc.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-01T09:28:00.577694+00:00"
+    },
+    "IL3Hglo5wgQ": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【初心者に多い】アカ凍結や情報漏洩リスク、実は危険なAIの使い方を実体験ベースで教える",
+      "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 81568,
+      "duration_min": 51,
+      "published": "2026-12-01T11:00:09Z",
+      "stars": 4,
+      "note": "notes/2026-12-01_IL3Hglo5wgQ.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:07:30.898934+00:00"
+    },
+    "OMJP67YRNXc": {
+      "attempts": 0,
+      "status": "done",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "channel": "Google DeepMind",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 81997,
+      "duration_min": 4,
+      "published": "2026-12-01T17:05:42Z",
+      "stars": 5,
+      "note": "notes/2026-12-02_OMJP67YRNXc.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:08:38.471661+00:00"
+    },
+    "JlOGuapN_5k": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Cooking with Codex: Ep. 2",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 20144,
+      "duration_min": 7,
+      "published": "2026-12-01T19:24:18Z",
+      "stars": 4,
+      "note": "notes/2026-12-02_JlOGuapN_5k.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:09:01.637783+00:00"
+    },
+    "G4g6znBfeKw": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【実演解説】Gemini 4 NeonでAntigravityが覚醒？！最新のAntigravityを使って開発をする方法を実際にお見せします！",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 9344,
+      "duration_min": 28,
+      "published": "2026-12-02T09:00:29Z",
+      "stars": 4,
+      "note": "notes/2026-12-02_G4g6znBfeKw.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:09:42.764405+00:00"
+    },
+    "YdpnBI13u8g": {
+      "attempts": 0,
+      "status": "done",
+      "title": "I Banned the Letter \"E\" From ChatGPT and Gemini… 💀",
+      "channel": "PROMPT PANIC",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 345973,
+      "duration_min": 5,
+      "published": "2026-11-27T18:33:02Z",
+      "stars": 3,
+      "note": "notes/2026-11-28_YdpnBI13u8g.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:10:52.854869+00:00"
+    },
+    "cl_kxZi5gBk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)",
+      "channel": "AI Edge",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 319779,
+      "duration_min": 19,
+      "published": "2026-11-26T17:20:21Z",
+      "stars": 5,
+      "note": "notes/2026-11-27_cl_kxZi5gBk.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-02T16:11:24.263634+00:00"
     }
   },
   "api_hint": {
@@ -3432,8 +3528,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-01",
-    "minutes": 61.0
+    "date_pt": "2026-12-02",
+    "minutes": 113.8
   },
-  "last_run": "2026-12-01T09:28:00.580572+00:00"
+  "last_run": "2026-12-02T16:11:24.265580+00:00"
 }
