@@ -3520,6 +3520,102 @@
       "note": "notes/2026-11-27_cl_kxZi5gBk.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-02T16:11:24.263634+00:00"
+    },
+    "NXDwvNO4_HI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Unleash your creativity with Codex",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 53158,
+      "duration_min": 7,
+      "published": "2026-12-02T20:42:54Z",
+      "stars": 4,
+      "note": "notes/2026-12-03_NXDwvNO4_HI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:33:26.078300+00:00"
+    },
+    "RF7Tv4AF4tU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Building Pico Cam with Codex",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 20738,
+      "duration_min": 11,
+      "published": "2026-12-03T01:06:40Z",
+      "stars": 4,
+      "note": "notes/2026-12-03_RF7Tv4AF4tU.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:33:53.036001+00:00"
+    },
+    "zUOyanPdkdo": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【スマホを閉じても動く】Museスマホ活用術5選｜リスト作成・アプリ化・名刺管理まで全公開",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 2135,
+      "duration_min": 11,
+      "published": "2026-12-03T10:01:58Z",
+      "stars": 4,
+      "note": "notes/2026-12-03_zUOyanPdkdo.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:34:43.764914+00:00"
+    },
+    "XIuZWuY_MB0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "AI, jobs and the future of the economy",
+      "channel": "Google DeepMind",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 5190,
+      "duration_min": 51,
+      "published": "2026-12-03T18:09:58Z",
+      "stars": 4,
+      "note": "notes/2026-12-04_XIuZWuY_MB0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:37:36.523646+00:00"
+    },
+    "yP1itqkFJEY": {
+      "attempts": 0,
+      "status": "done",
+      "title": "How to Use Gemini for business",
+      "channel": "Kevin Stratvert",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 356078,
+      "duration_min": 9,
+      "published": "2026-12-01T22:11:03Z",
+      "stars": 5,
+      "note": "notes/2026-12-02_yP1itqkFJEY.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:39:04.884926+00:00"
+    },
+    "IVlMi3fcfD8": {
+      "attempts": 0,
+      "status": "done",
+      "title": "ai video kaise banaye | ai se video kaise banaye | ai video kaise banaen | ai se cartoon video | Ai",
+      "channel": "Spreading Gyan",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 248660,
+      "duration_min": 16,
+      "published": "2026-11-26T02:40:10Z",
+      "stars": 3,
+      "note": "notes/2026-11-26_IVlMi3fcfD8.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-03T20:39:34.540603+00:00"
     }
   },
   "api_hint": {
@@ -3528,8 +3624,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-02",
-    "minutes": 113.8
+    "date_pt": "2026-12-03",
+    "minutes": 104.85
   },
-  "last_run": "2026-12-02T16:11:24.265580+00:00"
+  "last_run": "2026-12-03T20:39:34.543199+00:00"
 }

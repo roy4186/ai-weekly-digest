@@ -1,5 +1,61 @@
 [
   {
+    "title": "AI, jobs and the future of the economy",
+    "channel": "Google DeepMind",
+    "company": "google",
+    "published": "2026-12-03T18:09:58Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 51,
+    "views": 5190,
+    "stars": 4,
+    "note": "notes/2026-12-04_XIuZWuY_MB0.md",
+    "updated": "2026-12-03T20:37:36.523646+00:00",
+    "video_id": "XIuZWuY_MB0"
+  },
+  {
+    "title": "【スマホを閉じても動く】Museスマホ活用術5選｜リスト作成・アプリ化・名刺管理まで全公開",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-03T10:01:58Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 11,
+    "views": 2135,
+    "stars": 4,
+    "note": "notes/2026-12-03_zUOyanPdkdo.md",
+    "updated": "2026-12-03T20:34:43.764914+00:00",
+    "video_id": "zUOyanPdkdo"
+  },
+  {
+    "title": "Building Pico Cam with Codex",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-03T01:06:40Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 11,
+    "views": 20738,
+    "stars": 4,
+    "note": "notes/2026-12-03_RF7Tv4AF4tU.md",
+    "updated": "2026-12-03T20:33:53.036001+00:00",
+    "video_id": "RF7Tv4AF4tU"
+  },
+  {
+    "title": "Unleash your creativity with Codex",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-02T20:42:54Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 7,
+    "views": 53158,
+    "stars": 4,
+    "note": "notes/2026-12-03_NXDwvNO4_HI.md",
+    "updated": "2026-12-03T20:33:26.078300+00:00",
+    "video_id": "NXDwvNO4_HI"
+  },
+  {
     "title": "【実演解説】Gemini 4 NeonでAntigravityが覚醒？！最新のAntigravityを使って開発をする方法を実際にお見せします！",
     "channel": "いまにゅのAIプログラミング塾",
     "company": "other",
@@ -12,6 +68,20 @@
     "note": "notes/2026-12-02_G4g6znBfeKw.md",
     "updated": "2026-12-02T16:09:42.764405+00:00",
     "video_id": "G4g6znBfeKw"
+  },
+  {
+    "title": "How to Use Gemini for business",
+    "channel": "Kevin Stratvert",
+    "company": "",
+    "published": "2026-12-01T22:11:03Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 9,
+    "views": 356078,
+    "stars": 5,
+    "note": "notes/2026-12-02_yP1itqkFJEY.md",
+    "updated": "2026-12-03T20:39:04.884926+00:00",
+    "video_id": "yP1itqkFJEY"
   },
   {
     "title": "Cooking with Codex: Ep. 2",
@@ -306,6 +376,20 @@
     "note": "notes/2026-11-26_0A3OMo4radM.md",
     "updated": "2026-11-28T02:46:21.046268+00:00",
     "video_id": "0A3OMo4radM"
+  },
+  {
+    "title": "ai video kaise banaye | ai se video kaise banaye | ai video kaise banaen | ai se cartoon video | Ai",
+    "channel": "Spreading Gyan",
+    "company": "",
+    "published": "2026-11-26T02:40:10Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 16,
+    "views": 248660,
+    "stars": 3,
+    "note": "notes/2026-11-26_IVlMi3fcfD8.md",
+    "updated": "2026-12-03T20:39:34.540603+00:00",
+    "video_id": "IVlMi3fcfD8"
   },
   {
     "title": "5 developer tips for working with Gemini 4",
