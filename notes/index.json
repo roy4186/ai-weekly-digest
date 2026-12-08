@@ -1,5 +1,47 @@
 [
   {
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "channel": "AI Explained",
+    "company": "other",
+    "published": "2026-12-07T15:40:40Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 23,
+    "views": 86316,
+    "stars": 4,
+    "note": "notes/2026-12-08_S402tNrNeg4.md",
+    "updated": "2026-12-08T06:46:57.586850+00:00",
+    "video_id": "S402tNrNeg4"
+  },
+  {
+    "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+    "channel": "Jeff Su",
+    "company": "",
+    "published": "2026-12-07T13:00:33Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 15,
+    "views": 181884,
+    "stars": 4,
+    "note": "notes/2026-12-07_4U6uNznuO98.md",
+    "updated": "2026-12-08T06:49:04.391125+00:00",
+    "video_id": "4U6uNznuO98"
+  },
+  {
+    "title": "【1ポチ切り替え】GeminiのPCアプリで「Antigravity」を使うべき理由",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-07T11:12:58Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 18,
+    "views": 4805,
+    "stars": 4,
+    "note": "notes/2026-12-07_9ktFe8WhKTY.md",
+    "updated": "2026-12-08T06:45:42.860855+00:00",
+    "video_id": "9ktFe8WhKTY"
+  },
+  {
     "title": "【脱・初心者】Claude Codeのよく使う裏技コマンド15選｜自動化・時短・やり直しを1本で解説",
     "channel": "SHIFT AI ニュース",
     "company": "other",
@@ -278,6 +320,20 @@
     "note": "notes/2026-12-03_NXDwvNO4_HI.md",
     "updated": "2026-12-03T20:33:26.078300+00:00",
     "video_id": "NXDwvNO4_HI"
+  },
+  {
+    "title": "what are you doing Anthropic",
+    "channel": "The PrimeTime",
+    "company": "",
+    "published": "2026-12-02T15:51:22Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 14,
+    "views": 460354,
+    "stars": 4,
+    "note": "notes/2026-12-03_kNIPpllmFm4.md",
+    "updated": "2026-12-08T06:48:22.978560+00:00",
+    "video_id": "kNIPpllmFm4"
   },
   {
     "title": "Joe Rogan | AI Threatens a Human",
