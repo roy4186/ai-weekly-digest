@@ -1,5 +1,33 @@
 [
   {
+    "title": "What Googlers built with Gemini 4 Neon",
+    "channel": "Google for Developers",
+    "company": "google",
+    "published": "2026-12-09T00:00:37Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 7,
+    "views": 13283,
+    "stars": 5,
+    "note": "notes/2026-12-09_wr_RP850CIY.md",
+    "updated": "2026-12-09T04:49:26.858762+00:00",
+    "video_id": "wr_RP850CIY"
+  },
+  {
+    "title": "【忖度なし】Muse・Grok Bot・dotsオススメ結局どれ？それぞれの強み弱みを体験ベースで裏側まで教える",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-12-08T12:20:02Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 53,
+    "views": 48422,
+    "stars": 4,
+    "note": "notes/2026-12-08_idH6a-YrulI.md",
+    "updated": "2026-12-09T04:48:12.737375+00:00",
+    "video_id": "idH6a-YrulI"
+  },
+  {
     "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
     "channel": "AI Explained",
     "company": "other",
@@ -54,6 +82,20 @@
     "note": "notes/2026-12-05_n_vlB9bZBMA.md",
     "updated": "2026-12-06T01:47:41.695886+00:00",
     "video_id": "n_vlB9bZBMA"
+  },
+  {
+    "title": "Why Everyone Is Switching to Gemini",
+    "channel": "apunlisted",
+    "company": "",
+    "published": "2026-12-05T06:32:36Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 6,
+    "views": 342225,
+    "stars": 5,
+    "note": "notes/2026-12-05_vhOw9vBFt58.md",
+    "updated": "2026-12-09T04:49:50.867580+00:00",
+    "video_id": "vhOw9vBFt58"
   },
   {
     "title": "【Claude Code完全入門】なぜ我々はClaude Codeを使わなければならないのか？ChatGPT・Geminiとの違い、成果を分ける“ハーネス”の正体、AI活用5段階と実例まで徹底解説",
@@ -418,6 +460,20 @@
     "note": "notes/2026-12-01_IL3Hglo5wgQ.md",
     "updated": "2026-12-02T16:07:30.898934+00:00",
     "video_id": "IL3Hglo5wgQ"
+  },
+  {
+    "title": "앤트로픽이 스타트업 1,000개를 죽였습니다 (Claude Apps 총정리)",
+    "channel": "Jay Choi | 인디해커 라이프",
+    "company": "",
+    "published": "2026-12-01T10:00:29Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 7,
+    "views": 210313,
+    "stars": 4,
+    "note": "notes/2026-12-01_AgWKxVedbp8.md",
+    "updated": "2026-12-09T04:50:15.715279+00:00",
+    "video_id": "AgWKxVedbp8"
   },
   {
     "title": "【今更聞けない】Geminiの神機能「スキル」入門書｜仕事が丸ごと終わる厳選7選",
