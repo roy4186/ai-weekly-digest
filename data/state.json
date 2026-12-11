@@ -4160,6 +4160,86 @@
       "note": "notes/2026-12-09_u-T9f3k7xoI.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-10T08:55:55.559766+00:00"
+    },
+    "2JThQ9PPw7s": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Getting started with ChatGPT Space",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 31644,
+      "duration_min": 3,
+      "published": "2026-12-10T17:00:02Z",
+      "stars": 4,
+      "note": "notes/2026-12-11_2JThQ9PPw7s.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-11T10:16:21.733181+00:00"
+    },
+    "5qCgg8ZVtfg": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【PC版】Museの神機能「スペース・コネクター・定期実行」で仕事を自動化",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 116,
+      "duration_min": 17,
+      "published": "2026-12-11T08:30:00Z",
+      "stars": 4,
+      "note": "notes/2026-12-11_5qCgg8ZVtfg.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-11T10:18:21.877556+00:00"
+    },
+    "LQhm8m2UcUE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "MuseなどのAI秘書をフル活用する4ステップはこれ！AI秘書が覚醒する使いこなし方を解説させていただきます",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 544,
+      "duration_min": 32,
+      "published": "2026-12-11T09:00:08Z",
+      "stars": 4,
+      "note": "notes/2026-12-11_LQhm8m2UcUE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-11T10:19:41.320132+00:00"
+    },
+    "r19os_UkWKE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "This is real life Black Mirror...",
+      "channel": "The Infographics Show",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 327291,
+      "duration_min": 23,
+      "published": "2026-12-05T15:11:14Z",
+      "stars": 3,
+      "note": "notes/2026-12-06_r19os_UkWKE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-11T10:22:59.106513+00:00"
+    },
+    "1d1qHKP2rgY": {
+      "attempts": 0,
+      "status": "done",
+      "title": "“子どもが大人になる頃、仕事はない”…元OpenAI研究者が3億円を捨てて警告する理由",
+      "channel": "AI対策本部",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 280553,
+      "duration_min": 13,
+      "published": "2026-12-05T13:04:21Z",
+      "stars": 4,
+      "note": "notes/2026-12-05_1d1qHKP2rgY.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-11T10:24:39.090704+00:00"
     }
   },
   "api_hint": {
@@ -4168,8 +4248,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-10",
-    "minutes": 96.79999999999998
+    "date_pt": "2026-12-11",
+    "minutes": 88.66666666666666
   },
-  "last_run": "2026-12-10T08:55:55.562436+00:00"
+  "last_run": "2026-12-11T10:24:39.094016+00:00"
 }
