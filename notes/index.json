@@ -1,5 +1,33 @@
 [
   {
+    "title": "【会社員必見の裏技】Google Workspaceのヤバイ神機能5選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-13T07:02:42Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 17,
+    "views": 158,
+    "stars": 4,
+    "note": "notes/2026-12-13_2N8L1_whT_U.md",
+    "updated": "2026-12-13T08:35:43.287730+00:00",
+    "video_id": "2N8L1_whT_U"
+  },
+  {
+    "title": "【速報】最強復活!? ChatGPT最新モデル「GPT-6.3 Astra」公開。Claude Opus 5.5・Gemini 4と資料作成・3D・開発で実演比較。動画理解と料金も徹底解説",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-12T10:45:58Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 12,
+    "views": 7516,
+    "stars": 4,
+    "note": "notes/2026-12-12_Njm2YwlAH-0.md",
+    "updated": "2026-12-13T08:34:57.276263+00:00",
+    "video_id": "Njm2YwlAH-0"
+  },
+  {
     "title": "AI News: 5 Things That Blew My Mind This Week",
     "channel": "Matt Wolfe",
     "company": "other",
@@ -112,6 +140,20 @@
     "video_id": "2JThQ9PPw7s"
   },
   {
+    "title": "Claude Code Review, explained",
+    "channel": "Claude",
+    "company": "",
+    "published": "2026-12-10T13:19:45Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 7,
+    "views": 559520,
+    "stars": 5,
+    "note": "notes/2026-12-10_ghg9q7ptPtg.md",
+    "updated": "2026-12-13T08:38:10.732973+00:00",
+    "video_id": "ghg9q7ptPtg"
+  },
+  {
     "title": "【速報】最強の画像生成AI「Nano Banana 3」が登場。Geminiでの使い方を徹底解説《おすすめプロンプト付き》ChatGPTのGPT-image 2.6と7番勝負で比較・使い分けも",
     "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
     "company": "other",
@@ -138,6 +180,20 @@
     "note": "notes/2026-12-10_UiZvk0CbId4.md",
     "updated": "2026-12-10T08:55:32.253844+00:00",
     "video_id": "UiZvk0CbId4"
+  },
+  {
+    "title": "I can’t stand all this AI...",
+    "channel": "Linus Tech Tips",
+    "company": "",
+    "published": "2026-12-09T17:00:04Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 16,
+    "views": 1034690,
+    "stars": 4,
+    "note": "notes/2026-12-10_HM4pCw4nrFY.md",
+    "updated": "2026-12-13T08:36:59.677888+00:00",
+    "video_id": "HM4pCw4nrFY"
   },
   {
     "title": "Sneaky AI Breakthroughs Everybody Missed",
