@@ -4416,6 +4416,70 @@
       "note": "notes/2026-12-10_ghg9q7ptPtg.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-13T08:38:10.732973+00:00"
+    },
+    "_pyTFlXltAE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "いつもみていただいている皆さんに大切なお知らせです…登録者20万人突破記念に皆さんのコメントにお答えします！",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 7324,
+      "duration_min": 24,
+      "published": "2026-12-13T09:00:25Z",
+      "stars": 4,
+      "note": "notes/2026-12-13__pyTFlXltAE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-14T08:59:08.212360+00:00"
+    },
+    "rqo84KX5lbs": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【2026年AI総まとめ】1月から12月を月ごとに振り返り。Anthropic上場・GPT-6・Fable 5停止…5大トレンドと2027年の予想、AI導入の必勝法まで",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 4423,
+      "duration_min": 32,
+      "published": "2026-12-13T11:00:05Z",
+      "stars": 4,
+      "note": "notes/2026-12-13_rqo84KX5lbs.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-14T09:00:23.965616+00:00"
+    },
+    "4wyAFbGtCZ0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Google Just Broke Math Again... (40x Bigger Than OpenAI's)",
+      "channel": "AI Revolution",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 390076,
+      "duration_min": 16,
+      "published": "2026-12-06T22:23:28Z",
+      "stars": 4,
+      "note": "notes/2026-12-07_4wyAFbGtCZ0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-14T09:01:39.052080+00:00"
+    },
+    "DJL4sFZQNUg": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Nano Banana 3 Is Here (Fully Tested)",
+      "channel": "Paul J Lipsky",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 336525,
+      "duration_min": 18,
+      "published": "2026-12-08T17:02:34Z",
+      "stars": 5,
+      "note": "notes/2026-12-09_DJL4sFZQNUg.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-14T09:02:58.406653+00:00"
     }
   },
   "api_hint": {
@@ -4424,8 +4488,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-13",
-    "minutes": 52.266666666666666
+    "date_pt": "2026-12-14",
+    "minutes": 90.11666666666667
   },
-  "last_run": "2026-12-13T08:38:10.735977+00:00"
+  "last_run": "2026-12-14T09:02:58.409611+00:00"
 }
