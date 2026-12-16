@@ -4640,6 +4640,141 @@
       "note": "notes/2026-12-14_drOg1MMECHI.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-15T15:12:53.741239+00:00"
+    },
+    "HvTKEq9sA7k": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【性能爆上がり】Antigravityをスマホで遠隔操作する完全ガイド",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 5931,
+      "duration_min": 15,
+      "published": "2026-12-15T09:00:33Z",
+      "stars": 4,
+      "note": "notes/2026-12-15_HvTKEq9sA7k.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-16T09:12:13.123737+00:00"
+    },
+    "lmYbIq5JTno": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Designing a Drone from Scratch with Codex",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 81796,
+      "duration_min": 6,
+      "published": "2026-12-15T16:43:37Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_lmYbIq5JTno.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-12-16T09:15:29.232432+00:00"
+    },
+    "Vlt3h-Bj8zo": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Getting started with Tax Checkup in ChatGPT",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 12182,
+      "duration_min": 3,
+      "published": "2026-12-15T17:16:18Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_Vlt3h-Bj8zo.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-16T09:15:48.539079+00:00"
+    },
+    "7xRooahzm-8": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Making a track with Mathame and Lyria 4",
+      "channel": "Google DeepMind",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 9458,
+      "duration_min": 4,
+      "published": "2026-12-15T17:57:04Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_7xRooahzm-8.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-16T09:16:22.523222+00:00"
+    },
+    "K2RBo4Sety4": {
+      "attempts": 0,
+      "status": "done",
+      "title": "From notes to polished work with ChatGPT",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 34062,
+      "duration_min": 4,
+      "published": "2026-12-15T18:00:41Z",
+      "stars": 5,
+      "note": "notes/2026-12-16_K2RBo4Sety4.md",
+      "model": "gemini-3.8-flash",
+      "updated": "2026-12-16T09:20:00.759359+00:00"
+    },
+    "UyZe41IiQzU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Let ChatGPT take on the work you do often",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 15331,
+      "duration_min": 4,
+      "published": "2026-12-15T18:00:41Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_UyZe41IiQzU.md",
+      "model": "gemini-3.6-flash",
+      "updated": "2026-12-16T09:24:15.198378+00:00"
+    },
+    "ovtCjGTJ3MU": {
+      "attempts": 1,
+      "title": "OpenAIからヤバい機能が公開されました…ChatGPTのSkydiveがどうすごいか実際にお見せして解説します",
+      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "updated": "2026-12-16T09:30:01.007652+00:00",
+      "status": "failed"
+    },
+    "Z-BeAh0yKWc": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Google Intelligent Eyewear Smart Glasses by Gentle Monster",
+      "channel": "Unbox Therapy",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 642848,
+      "duration_min": 11,
+      "published": "2026-12-13T22:05:43Z",
+      "stars": 4,
+      "note": "notes/2026-12-14_Z-BeAh0yKWc.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-16T09:32:46.155646+00:00"
+    },
+    "xEw_kd5bHgo": {
+      "attempts": 0,
+      "status": "done",
+      "title": "OpenAI’s Skydive Just Killed So Many Startups",
+      "channel": "BetterWay",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 533436,
+      "duration_min": 10,
+      "published": "2026-12-15T06:00:01Z",
+      "stars": 4,
+      "note": "notes/2026-12-15_xEw_kd5bHgo.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-16T09:34:21.795031+00:00"
     }
   },
   "api_hint": {
@@ -4648,8 +4783,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-15",
-    "minutes": 246.63333333333333
+    "date_pt": "2026-12-16",
+    "minutes": 56.75
   },
-  "last_run": "2026-12-15T15:12:53.747205+00:00"
+  "last_run": "2026-12-16T09:34:21.798063+00:00"
 }
