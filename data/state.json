@@ -4740,9 +4740,18 @@
     "ovtCjGTJ3MU": {
       "attempts": 1,
       "title": "OpenAIからヤバい機能が公開されました…ChatGPTのSkydiveがどうすごいか実際にお見せして解説します",
-      "last_error": "gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-      "updated": "2026-12-16T09:30:01.007652+00:00",
-      "status": "failed"
+      "updated": "2026-12-17T01:25:35.290303+00:00",
+      "status": "done",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 18413,
+      "duration_min": 22,
+      "published": "2026-12-16T09:00:15Z",
+      "stars": 5,
+      "note": "notes/2026-12-16_ovtCjGTJ3MU.md",
+      "model": "gemini-3.5-flash-lite"
     },
     "Z-BeAh0yKWc": {
       "attempts": 0,
@@ -4775,6 +4784,102 @@
       "note": "notes/2026-12-15_xEw_kd5bHgo.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-16T09:34:21.795031+00:00"
+    },
+    "AcJdHN6pkE8": {
+      "attempts": 0,
+      "status": "done",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 6691,
+      "duration_min": 3,
+      "published": "2026-12-16T09:30:25Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_AcJdHN6pkE8.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:25:55.628332+00:00"
+    },
+    "ADOM9jRE2Xg": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【新機能】ChatGPTが速すぎる。僕がまだ喋ってるのにMacが動き出す。新機能「Skydive」でパワポ作成からGmailの下書きまでやってみた。声だけでPCを操作できる神ツールの実力を徹底検証",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 3918,
+      "duration_min": 14,
+      "published": "2026-12-16T10:24:59Z",
+      "stars": 5,
+      "note": "notes/2026-12-16_ADOM9jRE2Xg.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:26:22.803549+00:00"
+    },
+    "kqsnjxIbCTg": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "channel": "Google DeepMind",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 5830,
+      "duration_min": 3,
+      "published": "2026-12-16T12:05:24Z",
+      "stars": 4,
+      "note": "notes/2026-12-16_kqsnjxIbCTg.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:26:43.743672+00:00"
+    },
+    "LMPo_oh-T1U": {
+      "attempts": 0,
+      "status": "done",
+      "title": "ChatGPT Just Changed How I Use My Computer",
+      "channel": "Matt Wolfe",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 32024,
+      "duration_min": 25,
+      "published": "2026-12-16T19:58:28Z",
+      "stars": 4,
+      "note": "notes/2026-12-17_LMPo_oh-T1U.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:27:10.983684+00:00"
+    },
+    "KTdwmDSdLws": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
+      "channel": "TheAIGRID",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 370684,
+      "duration_min": 31,
+      "published": "2026-12-13T23:15:20Z",
+      "stars": 4,
+      "note": "notes/2026-12-14_KTdwmDSdLws.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:28:28.394300+00:00"
+    },
+    "s5QNBNHzFEw": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)",
+      "channel": "Ben AI",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 344613,
+      "duration_min": 20,
+      "published": "2026-12-09T16:19:02Z",
+      "stars": 4,
+      "note": "notes/2026-12-10_s5QNBNHzFEw.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-17T01:29:48.533148+00:00"
     }
   },
   "api_hint": {
@@ -4784,7 +4889,7 @@
   },
   "usage": {
     "date_pt": "2026-12-16",
-    "minutes": 56.75
+    "minutes": 175.86666666666665
   },
-  "last_run": "2026-12-16T09:34:21.798063+00:00"
+  "last_run": "2026-12-17T01:29:48.536324+00:00"
 }

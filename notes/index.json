@@ -1,5 +1,75 @@
 [
   {
+    "title": "ChatGPT Just Changed How I Use My Computer",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2026-12-16T19:58:28Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 25,
+    "views": 32024,
+    "stars": 4,
+    "note": "notes/2026-12-17_LMPo_oh-T1U.md",
+    "updated": "2026-12-17T01:27:10.983684+00:00",
+    "video_id": "LMPo_oh-T1U"
+  },
+  {
+    "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+    "channel": "Google DeepMind",
+    "company": "google",
+    "published": "2026-12-16T12:05:24Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 3,
+    "views": 5830,
+    "stars": 4,
+    "note": "notes/2026-12-16_kqsnjxIbCTg.md",
+    "updated": "2026-12-17T01:26:43.743672+00:00",
+    "video_id": "kqsnjxIbCTg"
+  },
+  {
+    "title": "【新機能】ChatGPTが速すぎる。僕がまだ喋ってるのにMacが動き出す。新機能「Skydive」でパワポ作成からGmailの下書きまでやってみた。声だけでPCを操作できる神ツールの実力を徹底検証",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-16T10:24:59Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 14,
+    "views": 3918,
+    "stars": 5,
+    "note": "notes/2026-12-16_ADOM9jRE2Xg.md",
+    "updated": "2026-12-17T01:26:22.803549+00:00",
+    "video_id": "ADOM9jRE2Xg"
+  },
+  {
+    "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-16T09:30:25Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 3,
+    "views": 6691,
+    "stars": 4,
+    "note": "notes/2026-12-16_AcJdHN6pkE8.md",
+    "updated": "2026-12-17T01:25:55.628332+00:00",
+    "video_id": "AcJdHN6pkE8"
+  },
+  {
+    "title": "OpenAIからヤバい機能が公開されました…ChatGPTのSkydiveがどうすごいか実際にお見せして解説します",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-12-16T09:00:15Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 22,
+    "views": 18413,
+    "stars": 5,
+    "note": "notes/2026-12-16_ovtCjGTJ3MU.md",
+    "updated": "2026-12-17T01:25:35.290303+00:00",
+    "video_id": "ovtCjGTJ3MU"
+  },
+  {
     "title": "From notes to polished work with ChatGPT",
     "channel": "OpenAI",
     "company": "openai",
@@ -222,6 +292,20 @@
     "note": "notes/2026-12-14_drOg1MMECHI.md",
     "updated": "2026-12-15T15:12:53.741239+00:00",
     "video_id": "drOg1MMECHI"
+  },
+  {
+    "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
+    "channel": "TheAIGRID",
+    "company": "",
+    "published": "2026-12-13T23:15:20Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 31,
+    "views": 370684,
+    "stars": 4,
+    "note": "notes/2026-12-14_KTdwmDSdLws.md",
+    "updated": "2026-12-17T01:28:28.394300+00:00",
+    "video_id": "KTdwmDSdLws"
   },
   {
     "title": "Google Intelligent Eyewear Smart Glasses by Gentle Monster",
@@ -460,6 +544,20 @@
     "note": "notes/2026-12-10_HM4pCw4nrFY.md",
     "updated": "2026-12-13T08:36:59.677888+00:00",
     "video_id": "HM4pCw4nrFY"
+  },
+  {
+    "title": "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)",
+    "channel": "Ben AI",
+    "company": "",
+    "published": "2026-12-09T16:19:02Z",
+    "source": "discovery",
+    "query": "Claude 新機能",
+    "duration_min": 20,
+    "views": 344613,
+    "stars": 4,
+    "note": "notes/2026-12-10_s5QNBNHzFEw.md",
+    "updated": "2026-12-17T01:29:48.533148+00:00",
+    "video_id": "s5QNBNHzFEw"
   },
   {
     "title": "Sneaky AI Breakthroughs Everybody Missed",
