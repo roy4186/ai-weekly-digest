@@ -1,5 +1,75 @@
 [
   {
+    "title": "What’s new with GPT-6.3 Astra?",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-18T23:37:19Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 4,
+    "views": 772,
+    "stars": 5,
+    "note": "notes/2026-12-19_2Lx_Bgd7ILo.md",
+    "updated": "2026-12-18T23:47:03.010609+00:00",
+    "video_id": "2Lx_Bgd7ILo"
+  },
+  {
+    "title": "AI News: We Got A Flood of New AI This Week!",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2026-12-18T19:09:21Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 28,
+    "views": 30510,
+    "stars": 4,
+    "note": "notes/2026-12-19_shv234jzvXY.md",
+    "updated": "2026-12-18T23:45:54.195408+00:00",
+    "video_id": "shv234jzvXY"
+  },
+  {
+    "title": "シンギュラリティが起こって、今「世界のどこ」が変わり始めたのか？",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-12-18T12:00:13Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 56,
+    "views": 57600,
+    "stars": 4,
+    "note": "notes/2026-12-18_VAxgnxtBRuM.md",
+    "updated": "2026-12-18T23:44:40.716293+00:00",
+    "video_id": "VAxgnxtBRuM"
+  },
+  {
+    "title": "ついにChatGPTが覚醒！現在最強のモデルGPT-6.3 Astraで作ったアウトプットをお見せして徹底解説します！",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-12-18T09:00:38Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 25,
+    "views": 15863,
+    "stars": 4,
+    "note": "notes/2026-12-18_x8547-lyOtY.md",
+    "updated": "2026-12-18T23:43:21.510324+00:00",
+    "video_id": "x8547-lyOtY"
+  },
+  {
+    "title": "What’s new for ChatGPT plugin developers",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-18T01:18:17Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 6,
+    "views": 34556,
+    "stars": 5,
+    "note": "notes/2026-12-18_bu_S9DR5cjs.md",
+    "updated": "2026-12-18T23:42:57.958529+00:00",
+    "video_id": "bu_S9DR5cjs"
+  },
+  {
     "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
     "channel": "AI Explained",
     "company": "other",
@@ -364,6 +434,20 @@
     "video_id": "dl9dNV0OlAs"
   },
   {
+    "title": "AI Scientist Grills Claude AI Over Superintelligence And Extinction",
+    "channel": "Decoded Genius Clips",
+    "company": "",
+    "published": "2026-12-14T14:00:03Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 10,
+    "views": 1297192,
+    "stars": 4,
+    "note": "notes/2026-12-14_4U1aaTW8rzE.md",
+    "updated": "2026-12-18T23:47:49.070761+00:00",
+    "video_id": "4U1aaTW8rzE"
+  },
+  {
     "title": "AnthropicとOpenAIが「暗号の弱点」を発見...なぜ中身を公開しないのか",
     "channel": "IT・AI速報チャンネル【ずんだもん解説】",
     "company": "other",
@@ -404,6 +488,20 @@
     "note": "notes/2026-12-14_drOg1MMECHI.md",
     "updated": "2026-12-15T15:12:53.741239+00:00",
     "video_id": "drOg1MMECHI"
+  },
+  {
+    "title": "Dario Amodei: The 60 Minutes Interview",
+    "channel": "60 Minutes",
+    "company": "",
+    "published": "2026-12-14T00:21:09Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 14,
+    "views": 1938887,
+    "stars": 5,
+    "note": "notes/2026-12-14_S3NO9K2mSmU.md",
+    "updated": "2026-12-18T23:47:26.450949+00:00",
+    "video_id": "S3NO9K2mSmU"
   },
   {
     "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
