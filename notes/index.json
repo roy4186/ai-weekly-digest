@@ -1,5 +1,33 @@
 [
   {
+    "title": "GPT-6.3 Astra for Developers",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-19T17:04:35Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 8,
+    "views": 109537,
+    "stars": 5,
+    "note": "notes/2026-12-20_rULRmRt6UT0.md",
+    "updated": "2026-12-19T23:01:54.647201+00:00",
+    "video_id": "rULRmRt6UT0"
+  },
+  {
+    "title": "【8割知らない】Google Keepにメモを貯めるだけで「スキル」まで作れる活用法3選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-19T08:30:05Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 13,
+    "views": 10615,
+    "stars": 4,
+    "note": "notes/2026-12-19_1cLCpZtmzmQ.md",
+    "updated": "2026-12-19T23:01:32.435699+00:00",
+    "video_id": "1cLCpZtmzmQ"
+  },
+  {
     "title": "What’s new with GPT-6.3 Astra?",
     "channel": "OpenAI",
     "company": "openai",
@@ -110,6 +138,20 @@
     "note": "notes/2026-12-18_mY9lemOtqmU.md",
     "updated": "2026-12-17T23:40:15.275760+00:00",
     "video_id": "mY9lemOtqmU"
+  },
+  {
+    "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+    "channel": "Cleo Abram",
+    "company": "",
+    "published": "2026-12-17T17:09:12Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 60,
+    "views": 1032776,
+    "stars": 4,
+    "note": "notes/2026-12-18_GZ5yON9Bhpk.md",
+    "updated": "2026-12-19T23:03:14.592983+00:00",
+    "video_id": "GZ5yON9Bhpk"
   },
   {
     "title": "【無料OK】Claude新機能で自分専用の仕事アプリをサクッと作成",
@@ -530,6 +572,20 @@
     "note": "notes/2026-12-14_Z-BeAh0yKWc.md",
     "updated": "2026-12-16T09:32:46.155646+00:00",
     "video_id": "Z-BeAh0yKWc"
+  },
+  {
+    "title": "Vì sao Claude vượt mặt ChatGPT?",
+    "channel": "Mèo Giải Thích",
+    "company": "",
+    "published": "2026-12-13T12:00:35Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 25,
+    "views": 755153,
+    "stars": 4,
+    "note": "notes/2026-12-13_T14H_r4KpuM.md",
+    "updated": "2026-12-19T23:04:31.627957+00:00",
+    "video_id": "T14H_r4KpuM"
   },
   {
     "title": "【2026年AI総まとめ】1月から12月を月ごとに振り返り。Anthropic上場・GPT-6・Fable 5停止…5大トレンドと2027年の予想、AI導入の必勝法まで",

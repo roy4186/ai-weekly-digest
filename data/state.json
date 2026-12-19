@@ -5120,6 +5120,70 @@
       "note": "notes/2026-12-14_4U1aaTW8rzE.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-18T23:47:49.070761+00:00"
+    },
+    "1cLCpZtmzmQ": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【8割知らない】Google Keepにメモを貯めるだけで「スキル」まで作れる活用法3選",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 10615,
+      "duration_min": 13,
+      "published": "2026-12-19T08:30:05Z",
+      "stars": 4,
+      "note": "notes/2026-12-19_1cLCpZtmzmQ.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-19T23:01:32.435699+00:00"
+    },
+    "rULRmRt6UT0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "GPT-6.3 Astra for Developers",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 109537,
+      "duration_min": 8,
+      "published": "2026-12-19T17:04:35Z",
+      "stars": 5,
+      "note": "notes/2026-12-20_rULRmRt6UT0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-19T23:01:54.647201+00:00"
+    },
+    "GZ5yON9Bhpk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+      "channel": "Cleo Abram",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 1032776,
+      "duration_min": 60,
+      "published": "2026-12-17T17:09:12Z",
+      "stars": 4,
+      "note": "notes/2026-12-18_GZ5yON9Bhpk.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-19T23:03:14.592983+00:00"
+    },
+    "T14H_r4KpuM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Vì sao Claude vượt mặt ChatGPT?",
+      "channel": "Mèo Giải Thích",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 755153,
+      "duration_min": 25,
+      "published": "2026-12-13T12:00:35Z",
+      "stars": 4,
+      "note": "notes/2026-12-13_T14H_r4KpuM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-19T23:04:31.627957+00:00"
     }
   },
   "api_hint": {
@@ -5128,8 +5192,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-18",
-    "minutes": 141.71666666666664
+    "date_pt": "2026-12-19",
+    "minutes": 105.66666666666667
   },
-  "last_run": "2026-12-18T23:47:49.073700+00:00"
+  "last_run": "2026-12-19T23:04:31.631883+00:00"
 }
