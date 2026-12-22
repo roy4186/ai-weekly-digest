@@ -1,5 +1,33 @@
 [
   {
+    "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+    "channel": "Google for Developers",
+    "company": "google",
+    "published": "2026-12-22T00:00:31Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 32,
+    "views": 562,
+    "stars": 4,
+    "note": "notes/2026-12-22_OPCnNlEWd3o.md",
+    "updated": "2026-12-22T02:09:57.175651+00:00",
+    "video_id": "OPCnNlEWd3o"
+  },
+  {
+    "title": "The future of game development",
+    "channel": "OpenAI",
+    "company": "openai",
+    "published": "2026-12-21T14:12:43Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 4,
+    "views": 258111,
+    "stars": 4,
+    "note": "notes/2026-12-21_Fe1KhJWR-UI.md",
+    "updated": "2026-12-22T02:09:28.943694+00:00",
+    "video_id": "Fe1KhJWR-UI"
+  },
+  {
     "title": "【超簡単】ChatGPTをより使いこなすための5つの神機能！アプデで進化したChatGPTの5つのおすすめ機能をご紹介します",
     "channel": "いまにゅのAIプログラミング塾",
     "company": "other",
@@ -222,6 +250,20 @@
     "note": "notes/2026-12-17_LMPo_oh-T1U.md",
     "updated": "2026-12-17T01:27:10.983684+00:00",
     "video_id": "LMPo_oh-T1U"
+  },
+  {
+    "title": "MIT Scientist Warns Anthropic Is Near Disaster",
+    "channel": "Future of Life Institute",
+    "company": "",
+    "published": "2026-12-16T16:50:59Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 20,
+    "views": 682368,
+    "stars": 4,
+    "note": "notes/2026-12-17_F1poQIysjT0.md",
+    "updated": "2026-12-22T02:11:17.518508+00:00",
+    "video_id": "F1poQIysjT0"
   },
   {
     "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",

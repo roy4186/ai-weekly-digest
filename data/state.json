@@ -5232,6 +5232,60 @@
       "note": "notes/2026-12-16_C4vfiHGT9wY.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-20T23:35:51.246072+00:00"
+    },
+    "Fe1KhJWR-UI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "The future of game development",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 258111,
+      "duration_min": 4,
+      "published": "2026-12-21T14:12:43Z",
+      "stars": 4,
+      "note": "notes/2026-12-21_Fe1KhJWR-UI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-22T02:09:28.943694+00:00"
+    },
+    "OPCnNlEWd3o": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+      "channel": "Google for Developers",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 562,
+      "duration_min": 32,
+      "published": "2026-12-22T00:00:31Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_OPCnNlEWd3o.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-22T02:09:57.175651+00:00"
+    },
+    "Ghu6Od2nCuA": {
+      "status": "too_long",
+      "title": "Future of AI & Programming with Anthropic Engineering Team | Lex Fridman Podcast #507",
+      "duration_min": 154,
+      "updated": "2026-12-22T02:09:57.180094+00:00"
+    },
+    "F1poQIysjT0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "MIT Scientist Warns Anthropic Is Near Disaster",
+      "channel": "Future of Life Institute",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 682368,
+      "duration_min": 20,
+      "published": "2026-12-16T16:50:59Z",
+      "stars": 4,
+      "note": "notes/2026-12-17_F1poQIysjT0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-22T02:11:17.518508+00:00"
     }
   },
   "api_hint": {
@@ -5240,8 +5294,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-20",
-    "minutes": 40.68333333333334
+    "date_pt": "2026-12-21",
+    "minutes": 56.75
   },
-  "last_run": "2026-12-20T23:35:51.248627+00:00"
+  "last_run": "2026-12-22T02:11:17.523288+00:00"
 }
