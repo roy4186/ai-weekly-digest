@@ -5286,6 +5286,118 @@
       "note": "notes/2026-12-17_F1poQIysjT0.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-22T02:11:17.518508+00:00"
+    },
+    "JZEhiOPv0Fs": {
+      "attempts": 0,
+      "status": "done",
+      "title": "I Asked Claude Opus 5.6 to Impress Me...",
+      "channel": "Matt Wolfe",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 100257,
+      "duration_min": 26,
+      "published": "2026-12-22T06:20:38Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_JZEhiOPv0Fs.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:29:48.163703+00:00"
+    },
+    "uVAN803cKYk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "3Dモデルを作るならこれ一択！写真1枚で自分がフィギュアに。Claude Code×Hi3D MCPの使い方を実演。GPT-6だけで作るとどこまで差が出る？同じ画像から作ったモデルを5項目で徹底比較！",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 890,
+      "duration_min": 11,
+      "published": "2026-12-22T10:00:02Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_uVAN803cKYk.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:31:03.295059+00:00"
+    },
+    "qjiWv0CG3d0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【引越し記念】ガチ勢たちがクソ便利で使ってる最新AIテクニックをすぐパクれる形でプレゼントする動画",
+      "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 46000,
+      "duration_min": 44,
+      "published": "2026-12-22T11:46:07Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_qjiWv0CG3d0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:32:35.613739+00:00"
+    },
+    "WSniXhPkmTY": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【画像分解スゴイ】Nano Banana 3で仕事の画像直しを完結させる方法7選",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 1279,
+      "duration_min": 16,
+      "published": "2026-12-22T11:46:30Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_WSniXhPkmTY.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:33:53.632796+00:00"
+    },
+    "ZRrrjXXSO6M": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【速報】Claude最新モデルOpus 5.6が公開。GPT-6.3を本当に抜き返したのか？Gemini 4・Opus 5.5と4モデルを同じ依頼で比較。Claude Codeの本質と使い方も",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 5090,
+      "duration_min": 14,
+      "published": "2026-12-22T14:10:53Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_ZRrrjXXSO6M.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:35:20.761317+00:00"
+    },
+    "p6Dua-2c4XY": {
+      "attempts": 0,
+      "status": "done",
+      "title": "The reason OpenAI just shut down its latest model | BBC News",
+      "channel": "BBC News",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 2738839,
+      "duration_min": 10,
+      "published": "2026-12-21T21:30:10Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_p6Dua-2c4XY.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:35:48.475877+00:00"
+    },
+    "iW6P1puQSBE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "SkyDive ChatGPT Can Do EVERYTHING? Is Human Work Over?🤯",
+      "channel": "Prasadtechintelugu",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 961142,
+      "duration_min": 21,
+      "published": "2026-12-19T13:23:24Z",
+      "stars": 3,
+      "note": "notes/2026-12-19_iW6P1puQSBE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-23T00:37:18.937505+00:00"
     }
   },
   "api_hint": {
@@ -5294,8 +5406,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-21",
-    "minutes": 56.75
+    "date_pt": "2026-12-22",
+    "minutes": 143.51666666666668
   },
-  "last_run": "2026-12-22T02:11:17.523288+00:00"
+  "last_run": "2026-12-23T00:37:18.940634+00:00"
 }

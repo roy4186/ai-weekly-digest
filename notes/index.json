@@ -1,5 +1,75 @@
 [
   {
+    "title": "【速報】Claude最新モデルOpus 5.6が公開。GPT-6.3を本当に抜き返したのか？Gemini 4・Opus 5.5と4モデルを同じ依頼で比較。Claude Codeの本質と使い方も",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-22T14:10:53Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 14,
+    "views": 5090,
+    "stars": 4,
+    "note": "notes/2026-12-22_ZRrrjXXSO6M.md",
+    "updated": "2026-12-23T00:35:20.761317+00:00",
+    "video_id": "ZRrrjXXSO6M"
+  },
+  {
+    "title": "【画像分解スゴイ】Nano Banana 3で仕事の画像直しを完結させる方法7選",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-22T11:46:30Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 16,
+    "views": 1279,
+    "stars": 4,
+    "note": "notes/2026-12-22_WSniXhPkmTY.md",
+    "updated": "2026-12-23T00:33:53.632796+00:00",
+    "video_id": "WSniXhPkmTY"
+  },
+  {
+    "title": "【引越し記念】ガチ勢たちがクソ便利で使ってる最新AIテクニックをすぐパクれる形でプレゼントする動画",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-12-22T11:46:07Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 44,
+    "views": 46000,
+    "stars": 4,
+    "note": "notes/2026-12-22_qjiWv0CG3d0.md",
+    "updated": "2026-12-23T00:32:35.613739+00:00",
+    "video_id": "qjiWv0CG3d0"
+  },
+  {
+    "title": "3Dモデルを作るならこれ一択！写真1枚で自分がフィギュアに。Claude Code×Hi3D MCPの使い方を実演。GPT-6だけで作るとどこまで差が出る？同じ画像から作ったモデルを5項目で徹底比較！",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-22T10:00:02Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 11,
+    "views": 890,
+    "stars": 4,
+    "note": "notes/2026-12-22_uVAN803cKYk.md",
+    "updated": "2026-12-23T00:31:03.295059+00:00",
+    "video_id": "uVAN803cKYk"
+  },
+  {
+    "title": "I Asked Claude Opus 5.6 to Impress Me...",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2026-12-22T06:20:38Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 26,
+    "views": 100257,
+    "stars": 4,
+    "note": "notes/2026-12-22_JZEhiOPv0Fs.md",
+    "updated": "2026-12-23T00:29:48.163703+00:00",
+    "video_id": "JZEhiOPv0Fs"
+  },
+  {
     "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
     "channel": "Google for Developers",
     "company": "google",
@@ -12,6 +82,20 @@
     "note": "notes/2026-12-22_OPCnNlEWd3o.md",
     "updated": "2026-12-22T02:09:57.175651+00:00",
     "video_id": "OPCnNlEWd3o"
+  },
+  {
+    "title": "The reason OpenAI just shut down its latest model | BBC News",
+    "channel": "BBC News",
+    "company": "",
+    "published": "2026-12-21T21:30:10Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 10,
+    "views": 2738839,
+    "stars": 4,
+    "note": "notes/2026-12-22_p6Dua-2c4XY.md",
+    "updated": "2026-12-23T00:35:48.475877+00:00",
+    "video_id": "p6Dua-2c4XY"
   },
   {
     "title": "The future of game development",
@@ -54,6 +138,20 @@
     "note": "notes/2026-12-20_rULRmRt6UT0.md",
     "updated": "2026-12-19T23:01:54.647201+00:00",
     "video_id": "rULRmRt6UT0"
+  },
+  {
+    "title": "SkyDive ChatGPT Can Do EVERYTHING? Is Human Work Over?🤯",
+    "channel": "Prasadtechintelugu",
+    "company": "",
+    "published": "2026-12-19T13:23:24Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 21,
+    "views": 961142,
+    "stars": 3,
+    "note": "notes/2026-12-19_iW6P1puQSBE.md",
+    "updated": "2026-12-23T00:37:18.937505+00:00",
+    "video_id": "iW6P1puQSBE"
   },
   {
     "title": "【8割知らない】Google Keepにメモを貯めるだけで「スキル」まで作れる活用法3選",
