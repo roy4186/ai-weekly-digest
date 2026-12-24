@@ -5398,6 +5398,102 @@
       "note": "notes/2026-12-19_iW6P1puQSBE.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-23T00:37:18.937505+00:00"
+    },
+    "UAaQqkkH4Fs": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Claudeの最新モデル「Opus 5.6」はどのくらいすごいの？Opus 5.6の強みや特徴を解説させていただきます",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 21062,
+      "duration_min": 21,
+      "published": "2026-12-23T09:01:01Z",
+      "stars": 4,
+      "note": "notes/2026-12-23_UAaQqkkH4Fs.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:21:48.973605+00:00"
+    },
+    "iXeLaPiSIr0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "中国の最先端フィジカルAIがすごすぎた！人型Unitree・リハビリFourier・マッサージFlexiv・縫製JACK・ByteDance展示会へ｜値段から操縦まで企業で使えるロボットとは？【前編】",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 966,
+      "duration_min": 17,
+      "published": "2026-12-23T14:04:50Z",
+      "stars": 4,
+      "note": "notes/2026-12-23_iXeLaPiSIr0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:23:04.293925+00:00"
+    },
+    "2wvRG12xP1c": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Hardware hacking with Gemini Neon in Google Antigravity",
+      "channel": "Google for Developers",
+      "company": "google",
+      "source": "channel",
+      "query": "",
+      "views": 16828,
+      "duration_min": 5,
+      "published": "2026-12-23T20:00:01Z",
+      "stars": 4,
+      "note": "notes/2026-12-24_2wvRG12xP1c.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:24:12.928686+00:00"
+    },
+    "wEkJ3qe5adM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Holiday Fireplace with dots",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 8113,
+      "duration_min": 60,
+      "published": "2026-12-23T20:25:21Z",
+      "stars": 3,
+      "note": "notes/2026-12-24_wEkJ3qe5adM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:25:34.463141+00:00"
+    },
+    "04MpTEsSTHE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Did Anthropic just kill Rust?",
+      "channel": "Fireship",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 1804568,
+      "duration_min": 5,
+      "published": "2026-12-21T20:12:46Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_04MpTEsSTHE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:26:43.145556+00:00"
+    },
+    "GeZOvDIhtW0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "AI Agents Plan Wedding & Create Their Own ‘Daughter’ | The Palki Sharma Show | IGR",
+      "channel": "India Global Review",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 816164,
+      "duration_min": 8,
+      "published": "2026-12-21T17:50:09Z",
+      "stars": 3,
+      "note": "notes/2026-12-22_GeZOvDIhtW0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-24T00:27:14.557379+00:00"
     }
   },
   "api_hint": {
@@ -5406,8 +5502,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-22",
-    "minutes": 143.51666666666668
+    "date_pt": "2026-12-23",
+    "minutes": 116.35
   },
-  "last_run": "2026-12-23T00:37:18.940634+00:00"
+  "last_run": "2026-12-24T00:27:14.560716+00:00"
 }
