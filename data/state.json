@@ -5494,6 +5494,86 @@
       "note": "notes/2026-12-22_GeZOvDIhtW0.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-24T00:27:14.557379+00:00"
+    },
+    "Yni_VHlsQMs": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Museのアウトプットが超よくなるプロのプロンプト術はこれ！AIをうまく使うために欠かせない指示出しの5つのコツを紹介します",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 14091,
+      "duration_min": 18,
+      "published": "2026-12-24T09:00:24Z",
+      "stars": 4,
+      "note": "notes/2026-12-24_Yni_VHlsQMs.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-25T00:15:13.532314+00:00"
+    },
+    "3XQqfuG_JhU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【初心者向け】Claude Codeで始める業務自動化入門ロードマップ5段階",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 2995,
+      "duration_min": 16,
+      "published": "2026-12-24T11:00:34Z",
+      "stars": 4,
+      "note": "notes/2026-12-24_3XQqfuG_JhU.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-25T00:16:27.151121+00:00"
+    },
+    "0R96QvzoPfI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "channel": "OpenAI",
+      "company": "openai",
+      "source": "channel",
+      "query": "",
+      "views": 106675,
+      "duration_min": 4,
+      "published": "2026-12-24T17:00:02Z",
+      "stars": 5,
+      "note": "notes/2026-12-25_0R96QvzoPfI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-25T00:17:34.811272+00:00"
+    },
+    "dz1MC7_v7L0": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off",
+      "channel": "CNN",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 902099,
+      "duration_min": 12,
+      "published": "2026-12-21T16:51:18Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_dz1MC7_v7L0.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-25T00:17:59.264398+00:00"
+    },
+    "IVl_aaBqCnU": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic Just Launched Claude 3D Builds (Everything You Need to Know)",
+      "channel": "Bart Slodyczka",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 788431,
+      "duration_min": 13,
+      "published": "2026-12-22T08:20:26Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_IVl_aaBqCnU.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-25T00:18:23.162819+00:00"
     }
   },
   "api_hint": {
@@ -5502,8 +5582,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-23",
-    "minutes": 116.35
+    "date_pt": "2026-12-24",
+    "minutes": 63.2
   },
-  "last_run": "2026-12-24T00:27:14.560716+00:00"
+  "last_run": "2026-12-25T00:18:23.166962+00:00"
 }
