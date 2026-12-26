@@ -1,5 +1,47 @@
 [
   {
+    "title": "【ウラ事情】社長直下でこっそり社員のクビを進めるAI部署が増加。一般社員が知り得ない残酷な世界とAI時代のキャリア攻略術とは",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2026-12-25T12:16:10Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 47,
+    "views": 24558,
+    "stars": 4,
+    "note": "notes/2026-12-25_brnpBiTyKq4.md",
+    "updated": "2026-12-26T00:02:05.072337+00:00",
+    "video_id": "brnpBiTyKq4"
+  },
+  {
+    "title": "既にロボットが店員として働いている！ファミリーマート×Galbot・無人倉庫・AUBOのロボットアームまで｜中国の最先端フィジカルAIに潜入【後編】",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-25T11:00:13Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 17,
+    "views": 898,
+    "stars": 4,
+    "note": "notes/2026-12-25_nP-Ya8tSGkQ.md",
+    "updated": "2026-12-26T00:00:48.099139+00:00",
+    "video_id": "nP-Ya8tSGkQ"
+  },
+  {
+    "title": "Museのアプデで増えた新機能をご紹介！超進化した最新の神機能4選をAIのプロが解説させていただきます",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-12-25T09:00:31Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 27,
+    "views": 22270,
+    "stars": 4,
+    "note": "notes/2026-12-25_C0TdaGUgDwI.md",
+    "updated": "2026-12-25T23:59:29.246363+00:00",
+    "video_id": "C0TdaGUgDwI"
+  },
+  {
     "title": "Get the most out of GPT-6.3 Astra",
     "channel": "OpenAI",
     "company": "openai",
@@ -98,6 +140,20 @@
     "video_id": "UAaQqkkH4Fs"
   },
   {
+    "title": "Anthropic's best model now comes with a very long naughty list...",
+    "channel": "Fireship",
+    "company": "",
+    "published": "2026-12-22T20:12:56Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 6,
+    "views": 2553023,
+    "stars": 4,
+    "note": "notes/2026-12-23_aPqG5OIbiJo.md",
+    "updated": "2026-12-26T00:03:15.769193+00:00",
+    "video_id": "aPqG5OIbiJo"
+  },
+  {
     "title": "【速報】Claude最新モデルOpus 5.6が公開。GPT-6.3を本当に抜き返したのか？Gemini 4・Opus 5.5と4モデルを同じ依頼で比較。Claude Codeの本質と使い方も",
     "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
     "company": "other",
@@ -180,6 +236,20 @@
     "note": "notes/2026-12-22_JZEhiOPv0Fs.md",
     "updated": "2026-12-23T00:29:48.163703+00:00",
     "video_id": "JZEhiOPv0Fs"
+  },
+  {
+    "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+    "channel": "Higgsfield AI",
+    "company": "",
+    "published": "2026-12-22T03:29:31Z",
+    "source": "discovery",
+    "query": "OpenAI ChatGPT",
+    "duration_min": 21,
+    "views": 789169,
+    "stars": 5,
+    "note": "notes/2026-12-22_yoMTeGlYce4.md",
+    "updated": "2026-12-26T00:03:43.541590+00:00",
+    "video_id": "yoMTeGlYce4"
   },
   {
     "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
