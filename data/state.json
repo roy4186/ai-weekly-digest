@@ -5654,6 +5654,54 @@
       "note": "notes/2026-12-22_yoMTeGlYce4.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-26T00:03:43.541590+00:00"
+    },
+    "6LedEmlYy10": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【フォーム連携OK】GoogleドライブのHTMLを\"使えるサイト\"として無料公開",
+      "channel": "SHIFT AI ニュース",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 11137,
+      "duration_min": 14,
+      "published": "2026-12-26T09:00:25Z",
+      "stars": 4,
+      "note": "notes/2026-12-26_6LedEmlYy10.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-26T23:41:21.532709+00:00"
+    },
+    "0RiE31ixq7A": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+      "channel": "Brock Mesarich | AI for Non Techies",
+      "company": "",
+      "source": "discovery",
+      "query": "Claude 新機能",
+      "views": 708511,
+      "duration_min": 6,
+      "published": "2026-12-21T20:49:38Z",
+      "stars": 4,
+      "note": "notes/2026-12-22_0RiE31ixq7A.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-26T23:41:44.928541+00:00"
+    },
+    "7pe-6q9Mv0Q": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
+      "channel": "AI Copium",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 675992,
+      "duration_min": 12,
+      "published": "2026-12-20T16:00:28Z",
+      "stars": 5,
+      "note": "notes/2026-12-21_7pe-6q9Mv0Q.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-26T23:42:09.032247+00:00"
     }
   },
   "api_hint": {
@@ -5662,8 +5710,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-25",
-    "minutes": 118.45
+    "date_pt": "2026-12-26",
+    "minutes": 31.883333333333333
   },
-  "last_run": "2026-12-26T00:03:43.545932+00:00"
+  "last_run": "2026-12-26T23:42:09.035939+00:00"
 }
