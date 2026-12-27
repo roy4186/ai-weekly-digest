@@ -5702,6 +5702,70 @@
       "note": "notes/2026-12-21_7pe-6q9Mv0Q.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2026-12-26T23:42:09.032247+00:00"
+    },
+    "ll4dj3TK2XE": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【10分でわかる】AI時代のセキュリティの基礎7つ。その使い方は社内で危ない？「送らないで」が守られない理由・だまされる手口・情報の行き先・会社と自分の守り方【限定講座の抜粋】",
+      "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 2518,
+      "duration_min": 11,
+      "published": "2026-12-27T05:06:34Z",
+      "stars": 5,
+      "note": "notes/2026-12-27_ll4dj3TK2XE.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-27T23:53:46.586819+00:00"
+    },
+    "WJ41LOXzwX4": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【神設定】Geminiが自分専用に使いやすくなる神設定4選！この機能を使えば周りより上手くGeminiを活用できます",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 16128,
+      "duration_min": 23,
+      "published": "2026-12-27T09:00:31Z",
+      "stars": 4,
+      "note": "notes/2026-12-27_WJ41LOXzwX4.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-27T23:54:10.723870+00:00"
+    },
+    "MYQGssn2azk": {
+      "attempts": 0,
+      "status": "done",
+      "title": "I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year",
+      "channel": "Hemant",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 1370033,
+      "duration_min": 18,
+      "published": "2026-12-23T15:46:12Z",
+      "stars": 5,
+      "note": "notes/2026-12-24_MYQGssn2azk.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-27T23:55:31.297234+00:00"
+    },
+    "Uz5I7Thxj7U": {
+      "attempts": 0,
+      "status": "done",
+      "title": "OpenAI Is Worse Than You Thought",
+      "channel": "big boss",
+      "company": "",
+      "source": "discovery",
+      "query": "OpenAI ChatGPT",
+      "views": 1005431,
+      "duration_min": 53,
+      "published": "2026-12-23T14:25:07Z",
+      "stars": 4,
+      "note": "notes/2026-12-23_Uz5I7Thxj7U.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2026-12-27T23:56:53.760261+00:00"
     }
   },
   "api_hint": {
@@ -5710,8 +5774,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-26",
-    "minutes": 31.883333333333333
+    "date_pt": "2026-12-27",
+    "minutes": 104.43333333333334
   },
-  "last_run": "2026-12-26T23:42:09.035939+00:00"
+  "last_run": "2026-12-27T23:56:53.764636+00:00"
 }
