@@ -1,5 +1,47 @@
 [
   {
+    "title": "【10分でわかる】AI秘書、ぶっちゃけこれがいい。Muse・Claude Duet・Grok Bot・dots・Geminiの違いと、Duetをやめた理由・仕事と暮らしの使い分け【限定講座の抜粋】",
+    "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "company": "other",
+    "published": "2026-12-28T10:30:28Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 10,
+    "views": 6401,
+    "stars": 4,
+    "note": "notes/2026-12-28_eIyh2KIF6nc.md",
+    "updated": "2026-12-29T02:58:50.925482+00:00",
+    "video_id": "eIyh2KIF6nc"
+  },
+  {
+    "title": "【徹底して】Claude Code・Codexに渡すと危険な情報とNG行動ワースト7",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-28T08:00:00Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 18,
+    "views": 3148,
+    "stars": 5,
+    "note": "notes/2026-12-28_cgGpGsqHaJI.md",
+    "updated": "2026-12-29T02:57:38.196254+00:00",
+    "video_id": "cgGpGsqHaJI"
+  },
+  {
+    "title": "Google Antigravity Just Became a Whole New App Again (13 New Features You Need to See)",
+    "channel": "Vaibhav Sisinty",
+    "company": "",
+    "published": "2026-12-27T11:30:09Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 17,
+    "views": 641224,
+    "stars": 4,
+    "note": "notes/2026-12-27_t8ScbZtHnZ4.md",
+    "updated": "2026-12-29T02:59:43.602708+00:00",
+    "video_id": "t8ScbZtHnZ4"
+  },
+  {
     "title": "【神設定】Geminiが自分専用に使いやすくなる神設定4選！この機能を使えば周りより上手くGeminiを活用できます",
     "channel": "いまにゅのAIプログラミング塾",
     "company": "other",
@@ -306,6 +348,20 @@
     "note": "notes/2026-12-22_JZEhiOPv0Fs.md",
     "updated": "2026-12-23T00:29:48.163703+00:00",
     "video_id": "JZEhiOPv0Fs"
+  },
+  {
+    "title": "Top Google AI researcher resigns: ‘AI is gonna go rogue’",
+    "channel": "CNN",
+    "company": "",
+    "published": "2026-12-22T04:00:30Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 14,
+    "views": 694030,
+    "stars": 4,
+    "note": "notes/2026-12-22_2CSG93xOEdg.md",
+    "updated": "2026-12-29T02:59:16.074336+00:00",
+    "video_id": "2CSG93xOEdg"
   },
   {
     "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
