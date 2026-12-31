@@ -1,5 +1,47 @@
 [
   {
+    "title": "Museを初期設定で使っている人は絶対見て！Museを使う上で確認すべき設定や危険性について解説いたします",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2026-12-30T09:00:35Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 18,
+    "views": 10036,
+    "stars": 4,
+    "note": "notes/2026-12-30_oU-T99WK2-Y.md",
+    "updated": "2026-12-31T01:04:17.585096+00:00",
+    "video_id": "oU-T99WK2-Y"
+  },
+  {
+    "title": "【PC閉じてもOK】GeminiのTask機能「リモートコンピュータ」でExcel・毎日のレポートを完全自動化",
+    "channel": "SHIFT AI ニュース",
+    "company": "other",
+    "published": "2026-12-30T04:00:21Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 16,
+    "views": 5423,
+    "stars": 5,
+    "note": "notes/2026-12-30_K0HQDAO8AJE.md",
+    "updated": "2026-12-31T01:03:02.988126+00:00",
+    "video_id": "K0HQDAO8AJE"
+  },
+  {
+    "title": "Anthropic hacks Millions of Claude users…",
+    "channel": "Albert Olgaard",
+    "company": "",
+    "published": "2026-12-29T12:19:39Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 6,
+    "views": 631614,
+    "stars": 4,
+    "note": "notes/2026-12-29_sp4F6ydX6oc.md",
+    "updated": "2026-12-31T01:05:59.334758+00:00",
+    "video_id": "sp4F6ydX6oc"
+  },
+  {
     "title": "【年末1日で覚える】ゼロから今必要なとこだけ！超ズルいAIエージェント基礎マスター動画！",
     "channel": "AI仙人 【AI歴10年・ガチADHD男】",
     "company": "other",
@@ -12,6 +54,20 @@
     "note": "notes/2026-12-29_8f4WaAkWpdM.md",
     "updated": "2026-12-30T01:20:23.637601+00:00",
     "video_id": "8f4WaAkWpdM"
+  },
+  {
+    "title": "Claude Desktop hacks 16 million users",
+    "channel": "Dr. Josh C. Simmons",
+    "company": "",
+    "published": "2026-12-28T16:35:31Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 14,
+    "views": 652856,
+    "stars": 3,
+    "note": "notes/2026-12-29_jqF_-rxXHkE.md",
+    "updated": "2026-12-31T01:05:37.027370+00:00",
+    "video_id": "jqF_-rxXHkE"
   },
   {
     "title": "【10分でわかる】AI秘書、ぶっちゃけこれがいい。Muse・Claude Duet・Grok Bot・dots・Geminiの違いと、Duetをやめた理由・仕事と暮らしの使い分け【限定講座の抜粋】",
