@@ -1,5 +1,61 @@
 [
   {
+    "title": "AI News: Anthropic Really Messed This Up",
+    "channel": "Matt Wolfe",
+    "company": "other",
+    "published": "2027-01-01T16:00:25Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 18,
+    "views": 65481,
+    "stars": 4,
+    "note": "notes/2027-01-02_djqWBt0TY1A.md",
+    "updated": "2027-01-02T01:15:41.407340+00:00",
+    "video_id": "djqWBt0TY1A"
+  },
+  {
+    "title": "【ここまで的中】この1年で社会が変わる「シンギュラリティ元年」で起こること",
+    "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+    "company": "other",
+    "published": "2027-01-01T12:34:07Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 52,
+    "views": 34698,
+    "stars": 4,
+    "note": "notes/2027-01-01_Fv5gm5_gIGM.md",
+    "updated": "2027-01-02T01:14:26.660608+00:00",
+    "video_id": "Fv5gm5_gIGM"
+  },
+  {
+    "title": "【最新版】Claude Codeでデザイン性の高いWebサイトを作ってみた！デザイン性が一気に良くなるコツなど解説いたします",
+    "channel": "いまにゅのAIプログラミング塾",
+    "company": "other",
+    "published": "2027-01-01T09:00:12Z",
+    "source": "channel",
+    "query": "",
+    "duration_min": 45,
+    "views": 12265,
+    "stars": 4,
+    "note": "notes/2027-01-01_BGUpuUZdJaI.md",
+    "updated": "2027-01-02T01:13:09.388006+00:00",
+    "video_id": "BGUpuUZdJaI"
+  },
+  {
+    "title": "Прощай Ray-Ban? Умные очки от Google и Samsung — топ!",
+    "channel": "Rozetked",
+    "company": "",
+    "published": "2026-12-31T11:00:37Z",
+    "source": "discovery",
+    "query": "Google Gemini",
+    "duration_min": 18,
+    "views": 904057,
+    "stars": 4,
+    "note": "notes/2026-12-31_4UDjwGHD2kM.md",
+    "updated": "2027-01-02T01:16:56.218474+00:00",
+    "video_id": "4UDjwGHD2kM"
+  },
+  {
     "title": "Google’s secret AI code was just stolen. What now? | BBC News",
     "channel": "BBC News",
     "company": "",
@@ -166,6 +222,20 @@
     "note": "notes/2026-12-27_ll4dj3TK2XE.md",
     "updated": "2026-12-27T23:53:46.586819+00:00",
     "video_id": "ll4dj3TK2XE"
+  },
+  {
+    "title": "Claude Engineering Lead: Stop Using Claude Like It's 2026",
+    "channel": "Nate Herk | AI Automation",
+    "company": "",
+    "published": "2026-12-26T15:04:24Z",
+    "source": "discovery",
+    "query": "Anthropic Claude",
+    "duration_min": 38,
+    "views": 644168,
+    "stars": 4,
+    "note": "notes/2026-12-27_WAgDpy3XecM.md",
+    "updated": "2027-01-02T01:18:22.485069+00:00",
+    "video_id": "WAgDpy3XecM"
   },
   {
     "title": "【フォーム連携OK】GoogleドライブのHTMLを\"使えるサイト\"として無料公開",

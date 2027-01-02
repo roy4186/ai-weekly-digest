@@ -5974,6 +5974,86 @@
       "note": "notes/2026-12-30_l86856vWoec.md",
       "model": "gemini-3.5-flash-lite",
       "updated": "2027-01-01T01:24:55.168637+00:00"
+    },
+    "BGUpuUZdJaI": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【最新版】Claude Codeでデザイン性の高いWebサイトを作ってみた！デザイン性が一気に良くなるコツなど解説いたします",
+      "channel": "いまにゅのAIプログラミング塾",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 12265,
+      "duration_min": 45,
+      "published": "2027-01-01T09:00:12Z",
+      "stars": 4,
+      "note": "notes/2027-01-01_BGUpuUZdJaI.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2027-01-02T01:13:09.388006+00:00"
+    },
+    "Fv5gm5_gIGM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "【ここまで的中】この1年で社会が変わる「シンギュラリティ元年」で起こること",
+      "channel": "AI仙人 【AI歴10年・ガチADHD男】",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 34698,
+      "duration_min": 52,
+      "published": "2027-01-01T12:34:07Z",
+      "stars": 4,
+      "note": "notes/2027-01-01_Fv5gm5_gIGM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2027-01-02T01:14:26.660608+00:00"
+    },
+    "djqWBt0TY1A": {
+      "attempts": 0,
+      "status": "done",
+      "title": "AI News: Anthropic Really Messed This Up",
+      "channel": "Matt Wolfe",
+      "company": "other",
+      "source": "channel",
+      "query": "",
+      "views": 65481,
+      "duration_min": 18,
+      "published": "2027-01-01T16:00:25Z",
+      "stars": 4,
+      "note": "notes/2027-01-02_djqWBt0TY1A.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2027-01-02T01:15:41.407340+00:00"
+    },
+    "4UDjwGHD2kM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Прощай Ray-Ban? Умные очки от Google и Samsung — топ!",
+      "channel": "Rozetked",
+      "company": "",
+      "source": "discovery",
+      "query": "Google Gemini",
+      "views": 904057,
+      "duration_min": 18,
+      "published": "2026-12-31T11:00:37Z",
+      "stars": 4,
+      "note": "notes/2026-12-31_4UDjwGHD2kM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2027-01-02T01:16:56.218474+00:00"
+    },
+    "WAgDpy3XecM": {
+      "attempts": 0,
+      "status": "done",
+      "title": "Claude Engineering Lead: Stop Using Claude Like It's 2026",
+      "channel": "Nate Herk | AI Automation",
+      "company": "",
+      "source": "discovery",
+      "query": "Anthropic Claude",
+      "views": 644168,
+      "duration_min": 38,
+      "published": "2026-12-26T15:04:24Z",
+      "stars": 4,
+      "note": "notes/2026-12-27_WAgDpy3XecM.md",
+      "model": "gemini-3.5-flash-lite",
+      "updated": "2027-01-02T01:18:22.485069+00:00"
     }
   },
   "api_hint": {
@@ -5982,8 +6062,8 @@
     "gemini-3.6-flash": "interactions_full"
   },
   "usage": {
-    "date_pt": "2026-12-31",
-    "minutes": 19.53333333333333
+    "date_pt": "2027-01-01",
+    "minutes": 171.35000000000002
   },
-  "last_run": "2027-01-01T01:24:55.171876+00:00"
+  "last_run": "2027-01-02T01:18:22.487873+00:00"
 }
